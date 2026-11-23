@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-13T18:36:06.375Z",
+  "updatedAt": "2026-11-23T22:24:13.619Z",
   "sources": [
     {
       "id": "game-home",
@@ -9,6 +9,7 @@
       "status": "ok",
       "articleCount": 13,
       "articleIds": [
+        "game-1319867",
         "game-1319403",
         "game-1319332",
         "game-1319209",
@@ -20,11 +21,10 @@
         "game-1317253",
         "game-1317131",
         "game-1316982",
-        "game-1316802",
-        "game-1316797"
+        "game-1316802"
       ],
-      "contentFingerprint": "1c763073b00f818d55f92c56dfae5e06936467a911fd627ee8849096a54a8bf1",
-      "lastContentChangeAt": "2026-11-13T18:08:12.587Z"
+      "contentFingerprint": "f4c431a6b8bf6de04645c86dc4fab6008df9ba687dd1d3b566741042e0636f11",
+      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
     },
     {
       "id": "game-updates",
@@ -33,6 +33,7 @@
       "status": "ok",
       "articleCount": 9,
       "articleIds": [
+        "game-1319867",
         "game-1319332",
         "game-1318632",
         "game-1317925",
@@ -40,11 +41,10 @@
         "game-1316588",
         "game-1315865",
         "game-1315568",
-        "game-1314808",
-        "game-1314013"
+        "game-1314808"
       ],
-      "contentFingerprint": "df9a756862b47a2853041c37b43e591806aecbfdb3ca9818207fd44a54d641e1",
-      "lastContentChangeAt": "2026-11-13T18:08:12.587Z"
+      "contentFingerprint": "61dcf801ab6d6ffbf0addc4576feb21f1bd672ee692f26b29e58805df296c0ae",
+      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
     },
     {
       "id": "game-balance",
@@ -93,6 +93,7 @@
       "status": "ok",
       "articleCount": 12,
       "articleIds": [
+        "ignite-1320225",
         "ignite-1319108",
         "ignite-1313342",
         "ignite-1312965",
@@ -103,14 +104,35 @@
         "ignite-1300009",
         "ignite-1295963",
         "ignite-1293068",
-        "ignite-1293092",
-        "ignite-1286303"
+        "ignite-1293092"
       ],
-      "contentFingerprint": "29a73ed361eead6a9124b175b490c521bf115a68ea7ae2a62c3ebc6c81cd38e4",
-      "lastContentChangeAt": "2026-11-13T18:08:12.587Z"
+      "contentFingerprint": "7e3e8558a6f51c7f6424888a414114e2a37b2ac7eb3fd4bb03c9652fa903a3fa",
+      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
     }
   ],
   "articles": [
+    {
+      "id": "ignite-1320225",
+      "title": "The New Wave: Ignite 2027 Partner Teams Program Now Open",
+      "url": "https://www.marvelrivalsesports.com/20261120/42828_1320225.html",
+      "publishedAt": "2026-11-20",
+      "category": "esports",
+      "sourceIds": [
+        "ignite-official"
+      ]
+    },
+    {
+      "id": "game-1319867",
+      "title": "Marvel Rivals Version 20261119 Patch Notes",
+      "url": "https://www.marvelrivals.com/gameupdate/20261118/41548_1319867.html",
+      "publishedAt": "2026-11-18",
+      "category": "patches",
+      "effectiveAt": "2026-11-19",
+      "sourceIds": [
+        "game-home",
+        "game-updates"
+      ]
+    },
     {
       "id": "game-1319403",
       "title": "Season 11: Doomsday // Dev Vision Vol. 23 | Marvel Rivals",
@@ -684,6 +706,36 @@
     }
   ],
   "facts": [
+    {
+      "id": "patch-20261119",
+      "title": "November 19 patch: Nightcrawler teleport preference and hero fixes",
+      "category": "patches",
+      "summary": "The November 19 live patch adds an optional Automatically Accept Invites setting for Nightcrawler's Tandem Teleport. It also fixes Black Cat's Turn of Fortune stealing issue, prevents Mantis from gaining Life Orbs from barriers and summons, and repairs the Times Square Competitive Rank Score display. The notes contain no numerical balance table and do not establish the IGNITE Grand Finals tournament game version.",
+      "sourceUrl": "https://www.marvelrivals.com/20261118/41525_1319867.html",
+      "publishedAt": "2026-11-18",
+      "effectiveAt": "2026-11-19T09:00:00Z",
+      "reviewedAt": "2026-11-23",
+      "relatedHeroIds": [
+        "nightcrawler",
+        "black-cat",
+        "mantis"
+      ]
+    },
+    {
+      "id": "anniversary-20261119",
+      "title": "Rivals' Day 2026 check-in and IGNITE drops are live",
+      "category": "season",
+      "summary": "The official November 19 patch lists the Rivals' Day 2026 check-in event from November 19 to December 11 at 09:00 UTC. Its IGNITE Twitch Drops begin with Group Stage watch time on November 23–25, followed by Main Event waves on November 27–29. These are reward windows, not match schedules or tournament-rule changes.",
+      "sourceUrl": "https://www.marvelrivals.com/gameupdate/20261118/41548_1319867.html",
+      "publishedAt": "2026-11-18",
+      "effectiveAt": "2026-11-19T09:00:00Z",
+      "reviewedAt": "2026-11-23",
+      "event": {
+        "startAt": "2026-11-19",
+        "endAt": "2026-12-11",
+        "datePrecision": "day"
+      }
+    },
     {
       "id": "season-11-20261113",
       "title": "Season 11: Nightcrawler, controller option and Grand Finals format",

@@ -2,7 +2,7 @@
   "meta": {
     "schemaVersion": 1,
     "name": "Lucifer.fps",
-    "syncedAt": "2026-11-13T18:36:05.281Z",
+    "syncedAt": "2026-11-23T22:24:15.065Z",
     "source": "https://arianwever.com/",
     "publicOnly": true,
     "attribution": [
@@ -20,7 +20,7 @@
       "teams": 67,
       "players": 531,
       "staff": 55,
-      "patches": 61,
+      "patches": 62,
       "maps": 24
     },
     "limitations": [
@@ -2127,6 +2127,23 @@
         ]
       },
       "balanceHistory": [
+        {
+          "id": "2026-11-19",
+          "date": "2026-11-19",
+          "title": "November 19 patch — Nightcrawler teleport setting and fixes",
+          "url": "https://www.marvelrivals.com/20261118/41525_1319867.html",
+          "changes": [
+            {
+              "hero": "Black Cat",
+              "text": "Fixed Turn of Fortune occasionally failing to steal Fortune when it hits an enemy.",
+              "type": "fix",
+              "section": "Black Cat",
+              "scope": "hero",
+              "facts": [],
+              "id": "Black Cat-1"
+            }
+          ]
+        },
         {
           "id": "2026-11-13",
           "date": "2026-11-13",
@@ -20838,6 +20855,23 @@
       "forms": null,
       "balanceHistory": [
         {
+          "id": "2026-11-19",
+          "date": "2026-11-19",
+          "title": "November 19 patch — Nightcrawler teleport setting and fixes",
+          "url": "https://www.marvelrivals.com/20261118/41525_1319867.html",
+          "changes": [
+            {
+              "hero": "Mantis",
+              "text": "Fixed Life Energy Blast incorrectly granting Life Orbs when it hits barriers and summons; it now grants them only from valid hero hits.",
+              "type": "fix",
+              "section": "Mantis",
+              "scope": "hero",
+              "facts": [],
+              "id": "Mantis-2"
+            }
+          ]
+        },
+        {
           "id": "2026-11-13",
           "date": "2026-11-13",
           "title": "Season 11 / Balance Post — November 13 2026",
@@ -22841,6 +22875,23 @@
         }
       ],
       "balanceHistory": [
+        {
+          "id": "2026-11-19",
+          "date": "2026-11-19",
+          "title": "November 19 patch — Nightcrawler teleport setting and fixes",
+          "url": "https://www.marvelrivals.com/20261118/41525_1319867.html",
+          "changes": [
+            {
+              "hero": "Nightcrawler",
+              "text": "Added an optional Automatically Accept Invites setting for Tandem Teleport. When enabled, invitations no longer require a manual acceptance.",
+              "type": "new",
+              "section": "Nightcrawler",
+              "scope": "hero",
+              "facts": [],
+              "id": "Nightcrawler-0"
+            }
+          ]
+        },
         {
           "id": "2026-11-13",
           "date": "2026-11-13",
@@ -220744,6 +220795,75 @@
     }
   ],
   "patches": [
+    {
+      "id": "2026-11-19",
+      "date": "2026-11-19",
+      "title": "November 19 patch — Nightcrawler teleport setting and fixes",
+      "url": "https://www.marvelrivals.com/20261118/41525_1319867.html",
+      "urlIsIndex": false,
+      "source": "official",
+      "highlights": [
+        "Nightcrawler Tandem Teleport preference",
+        "Black Cat and Mantis fixes",
+        "Competitive Rank Score display repair",
+        "Rivals' Day and IGNITE Drops"
+      ],
+      "changes": [
+        {
+          "hero": "Nightcrawler",
+          "text": "Added an optional Automatically Accept Invites setting for Tandem Teleport. When enabled, invitations no longer require a manual acceptance.",
+          "type": "new",
+          "section": "Nightcrawler",
+          "scope": "hero",
+          "facts": [],
+          "id": "Nightcrawler-0"
+        },
+        {
+          "hero": "Black Cat",
+          "text": "Fixed Turn of Fortune occasionally failing to steal Fortune when it hits an enemy.",
+          "type": "fix",
+          "section": "Black Cat",
+          "scope": "hero",
+          "facts": [],
+          "id": "Black Cat-1"
+        },
+        {
+          "hero": "Mantis",
+          "text": "Fixed Life Energy Blast incorrectly granting Life Orbs when it hits barriers and summons; it now grants them only from valid hero hits.",
+          "type": "fix",
+          "section": "Mantis",
+          "scope": "hero",
+          "facts": [],
+          "id": "Mantis-2"
+        },
+        {
+          "hero": null,
+          "text": "Fixed the Competitive Rank Score interface in Times Square so it updates in real time.",
+          "type": "fix",
+          "section": "November 19 patch",
+          "scope": "system",
+          "facts": [],
+          "id": "patch-20261119-3"
+        },
+        {
+          "hero": null,
+          "text": "Rivals' Day 2026 check-in runs November 19–December 11 at 09:00 UTC. IGNITE Grand Finals Twitch Drop watch windows begin with Group Stage November 23–25.",
+          "type": "new",
+          "section": "November 19 patch",
+          "scope": "system",
+          "facts": [
+            "2026",
+            "19",
+            "11",
+            "09",
+            "00",
+            "23",
+            "25"
+          ],
+          "id": "patch-20261119-4"
+        }
+      ]
+    },
     {
       "id": "2026-11-13",
       "date": "2026-11-13",
