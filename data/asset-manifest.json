@@ -2329,9 +2329,9 @@
         "name": "Nightcrawler",
         "officialName": "NIGHTCRAWLER",
         "sourcePage": "https://www.marvelrivals.com/heroes/2mpwiwa9ct6hn/index.html",
-        "portrait": "/media/heroes/b9d60d50595419033a5c.png",
-        "thumbnail": "/media/heroes/b9d60d50595419033a5c.png",
-        "art": "/media/heroes/b9d60d50595419033a5c.png",
+        "portrait": "/media/heroes/lord/nightcrawler.png",
+        "thumbnail": "/media/heroes/lord/nightcrawler.png",
+        "art": "/media/heroes/nightcrawler-costume.webp",
         "card": null,
         "abilities": {}
       }
@@ -12468,6 +12468,20 @@
       "sha256": "b9d60d50595419033a5cfa507c3b3405ea5038fb9facc397a32a1f1b93bf62fa",
       "bytes": 36161,
       "type": "image/png"
+    },
+    "/media/heroes/lord/nightcrawler.png": {
+      "sourceUrl": "https://rivalskins.com/wp-content/uploads/marvel-assets/ui/heroes/avatar/nightcrawler_avatar.png",
+      "sourcePage": "https://rivalskins.com/hero/nightcrawler/",
+      "sha256": "f574ed3b4380f550cbd483707d0a8d07bf4fb848dde35e3f9802606551fd962c",
+      "bytes": 26693,
+      "type": "image/png"
+    },
+    "/media/heroes/nightcrawler-costume.webp": {
+      "sourceUrl": "https://rivalskins.com/wp-content/uploads/marvel-assets/items/costume/55/img_nightcrawler.webp",
+      "sourcePage": "https://rivalskins.com/item/4587/nightcrawler-costume-nightcrawler/",
+      "sha256": "9be2c9608a125d27ffa5ad700e98871d6f90b70cf7d6b87e79826ffeda785df3",
+      "bytes": 95348,
+      "type": "image/webp"
     }
   },
   "coverage": {

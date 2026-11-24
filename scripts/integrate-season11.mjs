@@ -109,8 +109,8 @@ async function main() {
   if (entity?.portrait) {
     headshots.heroes.nightcrawler = {
       path: entity.portrait,
-      sourceUrl: NIGHTCRAWLER_URL,
-      sourceLabel: 'official-nightcrawler-portrait',
+      sourceUrl: 'https://rivalskins.com/wp-content/uploads/marvel-assets/ui/heroes/avatar/nightcrawler_avatar.png',
+      sourceLabel: 'nightcrawler_avatar',
     };
   }
   const temporary = `${dataPath}.season11.tmp`;
