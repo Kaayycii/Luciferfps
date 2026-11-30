@@ -20,7 +20,7 @@
       "teams": 67,
       "players": 531,
       "staff": 55,
-      "patches": 62,
+      "patches": 63,
       "maps": 24
     },
     "limitations": [
@@ -11531,6 +11531,23 @@
       "forms": null,
       "balanceHistory": [
         {
+          "id": "2026-11-26",
+          "date": "2026-11-26",
+          "title": "November 26 patch — Incursion Point and fixes",
+          "url": "https://www.marvelrivals.com/20261125/41525_1320745.html",
+          "changes": [
+            {
+              "id": "nov26-0",
+              "hero": "Groot",
+              "text": "Fixed wall Awakened effects triggering when destructible barriers are attacked on Museum of Contemplation.",
+              "type": "fix",
+              "section": "Groot",
+              "scope": "hero",
+              "facts": []
+            }
+          ]
+        },
+        {
           "id": "2026-11-13",
           "date": "2026-11-13",
           "title": "Season 11 / Balance Post — November 13 2026",
@@ -18109,6 +18126,23 @@
       "forms": null,
       "balanceHistory": [
         {
+          "id": "2026-11-26",
+          "date": "2026-11-26",
+          "title": "November 26 patch — Incursion Point and fixes",
+          "url": "https://www.marvelrivals.com/20261125/41525_1320745.html",
+          "changes": [
+            {
+              "id": "nov26-2",
+              "hero": "Loki",
+              "text": "Fixed abnormally high ultimate charge efficiency when transforming through Villain’s Illusion.",
+              "type": "fix",
+              "section": "Loki",
+              "scope": "hero",
+              "facts": []
+            }
+          ]
+        },
+        {
           "id": "2026-11-13",
           "date": "2026-11-13",
           "title": "Season 11 / Balance Post — November 13 2026",
@@ -22104,6 +22138,23 @@
       ],
       "forms": null,
       "balanceHistory": [
+        {
+          "id": "2026-11-26",
+          "date": "2026-11-26",
+          "title": "November 26 patch — Incursion Point and fixes",
+          "url": "https://www.marvelrivals.com/20261125/41525_1320745.html",
+          "changes": [
+            {
+              "id": "nov26-1",
+              "hero": "Moon Knight",
+              "text": "Fixed Blood Moon Trap Talons of Khonshu failing to damage map energy barriers.",
+              "type": "fix",
+              "section": "Moon Knight",
+              "scope": "hero",
+              "facts": []
+            }
+          ]
+        },
         {
           "id": "2026-08-07",
           "date": "2026-08-07",
@@ -220795,6 +220846,66 @@
     }
   ],
   "patches": [
+    {
+      "id": "2026-11-26",
+      "date": "2026-11-26",
+      "title": "November 26 patch — Incursion Point and fixes",
+      "url": "https://www.marvelrivals.com/20261125/41525_1320745.html",
+      "urlIsIndex": false,
+      "source": "official",
+      "highlights": [
+        "Incursion Point 18 vs. 18",
+        "Groot, Moon Knight and Loki fixes",
+        "Map positioning fixes"
+      ],
+      "changes": [
+        {
+          "id": "nov26-0",
+          "hero": "Groot",
+          "text": "Fixed wall Awakened effects triggering when destructible barriers are attacked on Museum of Contemplation.",
+          "type": "fix",
+          "section": "Groot",
+          "scope": "hero",
+          "facts": []
+        },
+        {
+          "id": "nov26-1",
+          "hero": "Moon Knight",
+          "text": "Fixed Blood Moon Trap Talons of Khonshu failing to damage map energy barriers.",
+          "type": "fix",
+          "section": "Moon Knight",
+          "scope": "hero",
+          "facts": []
+        },
+        {
+          "id": "nov26-2",
+          "hero": "Loki",
+          "text": "Fixed abnormally high ultimate charge efficiency when transforming through Villain’s Illusion.",
+          "type": "fix",
+          "section": "Loki",
+          "scope": "hero",
+          "facts": []
+        },
+        {
+          "id": "nov26-3",
+          "hero": null,
+          "text": "Fixed abnormal displacement or revival positions on Museum of Contemplation, God Quarry and Hydra Charteris Base.",
+          "type": "neutral",
+          "section": "Maps and modes",
+          "scope": "system",
+          "facts": []
+        },
+        {
+          "id": "nov26-4",
+          "hero": null,
+          "text": "Incursion Point added for 18 vs. 18 Chrono Annihilation; unavailable on PS4. Ranked availability was not announced.",
+          "type": "neutral",
+          "section": "Maps and modes",
+          "scope": "system",
+          "facts": []
+        }
+      ]
+    },
     {
       "id": "2026-11-19",
       "date": "2026-11-19",

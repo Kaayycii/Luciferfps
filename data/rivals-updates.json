@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T22:24:13.619Z",
+  "updatedAt": "2026-11-30T17:24:39.933Z",
   "sources": [
     {
       "id": "game-home",
@@ -9,6 +9,7 @@
       "status": "ok",
       "articleCount": 13,
       "articleIds": [
+        "game-1320745",
         "game-1319867",
         "game-1319403",
         "game-1319332",
@@ -20,11 +21,10 @@
         "game-1317554",
         "game-1317253",
         "game-1317131",
-        "game-1316982",
-        "game-1316802"
+        "game-1316982"
       ],
-      "contentFingerprint": "f4c431a6b8bf6de04645c86dc4fab6008df9ba687dd1d3b566741042e0636f11",
-      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
+      "contentFingerprint": "6623761901f46fa4e57cdf9ac238dbf1ca3d21a51d1f2b5e04322b90c96aaff9",
+      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
     },
     {
       "id": "game-updates",
@@ -33,6 +33,7 @@
       "status": "ok",
       "articleCount": 9,
       "articleIds": [
+        "game-1320745",
         "game-1319867",
         "game-1319332",
         "game-1318632",
@@ -40,11 +41,10 @@
         "game-1317253",
         "game-1316588",
         "game-1315865",
-        "game-1315568",
-        "game-1314808"
+        "game-1315568"
       ],
-      "contentFingerprint": "61dcf801ab6d6ffbf0addc4576feb21f1bd672ee692f26b29e58805df296c0ae",
-      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
+      "contentFingerprint": "00218a98a35d8c18fe408cab0cdd25a3b076808247ee4ba0f4f386caff7cf4b2",
+      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
     },
     {
       "id": "game-balance",
@@ -93,6 +93,7 @@
       "status": "ok",
       "articleCount": 12,
       "articleIds": [
+        "ignite-1321444",
         "ignite-1320225",
         "ignite-1319108",
         "ignite-1313342",
@@ -103,14 +104,35 @@
         "ignite-1305457",
         "ignite-1300009",
         "ignite-1295963",
-        "ignite-1293068",
         "ignite-1293092"
       ],
-      "contentFingerprint": "7e3e8558a6f51c7f6424888a414114e2a37b2ac7eb3fd4bb03c9652fa903a3fa",
-      "lastContentChangeAt": "2026-11-23T22:24:13.619Z"
+      "contentFingerprint": "73f2f61e8609e63de11fd8dcf7a1fb51e60e16ef52aa2ac7d8ef53040306a7e3",
+      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
     }
   ],
   "articles": [
+    {
+      "id": "ignite-1321444",
+      "title": "Welcome to the 2027 Marvel Rivals Esports Season: Dynasty & Rebirth",
+      "url": "https://www.marvelrivalsesports.com/20261128/42828_1321444.html",
+      "publishedAt": "2026-11-28",
+      "category": "esports",
+      "sourceIds": [
+        "ignite-official"
+      ]
+    },
+    {
+      "id": "game-1320745",
+      "title": "Marvel Rivals Version 20261126 Patch Notes",
+      "url": "https://www.marvelrivals.com/gameupdate/20261125/41548_1320745.html",
+      "publishedAt": "2026-11-25",
+      "category": "patches",
+      "effectiveAt": "2026-11-26",
+      "sourceIds": [
+        "game-home",
+        "game-updates"
+      ]
+    },
     {
       "id": "ignite-1320225",
       "title": "The New Wave: Ignite 2027 Partner Teams Program Now Open",
@@ -706,6 +728,31 @@
     }
   ],
   "facts": [
+    {
+      "id": "patch-20261126",
+      "title": "November 26 patch: Incursion Point and gameplay fixes",
+      "category": "patches",
+      "summary": "Incursion Point joins the 18 vs. 18 Chrono Annihilation mode; the map and mode are unavailable on PS4. The update fixes Groot wall effects on destructible barriers, Moon Knight’s Blood Moon Trap damage against map energy barriers, Loki’s abnormal ultimate charge during Villain’s Illusion, and displacement or revival positioning issues on three maps. The notes do not establish a ranked map-pool change.",
+      "sourceUrl": "https://www.marvelrivals.com/20261125/41525_1320745.html",
+      "publishedAt": "2026-11-25",
+      "effectiveAt": "2026-11-26T09:00:00Z",
+      "reviewedAt": "2026-11-30",
+      "relatedHeroIds": [
+        "groot",
+        "moon-knight",
+        "loki"
+      ]
+    },
+    {
+      "id": "ignite-2027-structure",
+      "title": "IGNITE 2027: new regional structure",
+      "category": "esports",
+      "summary": "The 2027 announcement identifies Americas, EMEA, Asia-Pacific and Oceania as competitive regions. China and Asia merge into APAC, while OCE becomes a separate major region. The announced season includes regional stages and two international finals.",
+      "sourceUrl": "https://www.marvelrivalsesports.com/20261128/42828_1321444.html",
+      "publishedAt": "2026-11-28",
+      "effectiveAt": "2026-11-28",
+      "reviewedAt": "2026-11-30"
+    },
     {
       "id": "patch-20261119",
       "title": "November 19 patch: Nightcrawler teleport preference and hero fixes",
