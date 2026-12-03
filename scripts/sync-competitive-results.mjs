@@ -138,7 +138,7 @@ export async function syncCompetitiveResults({ fetchImpl = fetch, now = new Date
   const next = { schemaVersion: 1, updatedAt: now, checkedAt: now, latestResultAt: completed[0]?.scheduledAt || null, coverage, sources, corroboration: previous?.corroboration || [], sourceSnapshots, series };
   if (sourceSnapshots['grand-finals-2026']?.length) {
     coverage.event = 'IGNITE 2026 Stage 2 and Grand Finals';
-    coverage.scope = 'Published series results and available map scores only. Grand Finals series lack map-level breakdowns; player scoreboards, rosters, hero picks and bans are not inferred.';
+    coverage.scope = 'Published series and available map results only. Grand Finals map coverage is incomplete; player scoreboards, rosters, hero picks and bans are not inferred.';
   }
   if (previous && JSON.stringify({ ...next, updatedAt: '', checkedAt: '' }) === JSON.stringify({ ...previous, updatedAt: '', checkedAt: '' })) { console.log(`Competitive results checked: ${completed.length} completed series; unchanged.`); return { changed: false, data: previous, failures }; }
   const temporary = new URL('data/competitive-results.json.tmp', root);

@@ -51,7 +51,7 @@ test('checked snapshot contains consistent unique completed series and no fabric
   assert.equal(new Set(competitiveResults.series.map(record => record.id)).size, competitiveResults.series.length);
   assert.equal(competitiveResults.coverage.completedSeries, competitiveResults.series.filter(record => record.status === 'completed').length);
   for (const record of competitiveResults.series) {
-    assert.ok(['esportswatchguide.com','clutchscore.com.tr','estnn.com','escharts.com'].includes(new URL(record.sourceUrl).hostname));
+    assert.ok(['esportswatchguide.com','clutchscore.com.tr','estnn.com','escharts.com','www.mrvl.net'].includes(new URL(record.sourceUrl).hostname));
     assert.equal('players' in record, false);
     if (record.status === 'completed') assert.equal(record.winner, record.scoreA > record.scoreB ? record.teamA : record.teamB);
     else { assert.equal(record.winner, null); assert.equal(record.scoreA, null); assert.equal(record.scoreB, null); }

@@ -24,7 +24,7 @@ export function parsePlayerScoreboard(html, {id, sourceUrl, catalog, seriesIndex
  const dates=all(header,n=>n.tag==='p').map(text);const calendar=dates.find(value=>new RegExp('(?:'+monthNames.join('|')+') [0-9]{1,2}').test(value));
  const dateMatch=calendar?.match(new RegExp('('+monthNames.join('|')+') ([0-9]{1,2})'));if(!dateMatch)throw Error('Missing displayed match date');
  const eventText=all(header,n=>n.tag==='a'&&n.attrs.href?.startsWith('/events/')).map(text).find(value=>value.includes('2026'))||'';
- if(!eventText.includes('2026')||!/Stage 2/.test(eventText))throw Error('Unapproved event scope');
+ if(!eventText.includes('2026')||!/(Stage 2|Grand Finals)/i.test(eventText))throw Error('Unapproved event scope');
  const date='2026-'+String(monthNames.indexOf(dateMatch[1])+1).padStart(2,'0')+'-'+dateMatch[2].padStart(2,'0');
  const result=candidates.find(match=>match.date===date);if(!result)throw Error('Match is not corroborated in the verified results index');
  const forward=key(result.teamAId)===key(ta.id);if((forward?result.scoreA:result.scoreB)!==scoreA||(forward?result.scoreB:result.scoreA)!==scoreB)throw Error('Series score conflicts with verified results');
@@ -46,7 +46,7 @@ export function parsePlayerScoreboard(html, {id, sourceUrl, catalog, seriesIndex
  return {id,date,scheduledAt:result.scheduledAt,event:result.event,region:result.region,teamA:ta.name,teamB:tb.name,scoreA,scoreB,winner:scoreA>scoreB?ta.name:tb.name,mapCount:scoreA+scoreB,sourceUrl,recordType:'combined-series-scoreboard',players};
 }
 export async function fetchPlayerPage(url,fetchImpl=fetch){const u=new URL(url);if(u.origin!=='https://www.mrvl.net'||!/^\/(?:matches|events)\/[a-z0-9]{20,40}$/.test(u.pathname))throw Error('Unapproved player source');const r=await fetchImpl(u,{signal:AbortSignal.timeout(15000),redirect:'error',headers:{accept:'text/html'}});if(!r.ok)throw Error('HTTP '+r.status);if(!String(r.headers.get('content-type')).includes('text/html'))throw Error('Unexpected source type');if(Number(r.headers.get('content-length'))>4000000)throw Error('Source too large');const html=await r.text();if(html.length>4000000)throw Error('Source too large');return html;}
-const EVENTS=['jd7acf0rwgyjn13bhst3rq8mr58ekfpj','jd74f7y9gzpvx507ey3njkaqzn8ek3j7','jd73qnaxmjwet7kcz7m4b8waeh8eg86s','jd79jzjjphhgpfa7yakxe3d4598e2v0f','jd71p60z0nf0fzrwarmqmxsfjd8e471b','jd79pcthc0pjgj9pm52z9wvzfx8epeks'];
+const EVENTS=['jd78jbfmhn8qxsj4y4sy2a9z1d8g1pmd','jd7acf0rwgyjn13bhst3rq8mr58ekfpj','jd74f7y9gzpvx507ey3njkaqzn8ek3j7','jd73qnaxmjwet7kcz7m4b8waeh8eg86s','jd79jzjjphhgpfa7yakxe3d4598e2v0f','jd71p60z0nf0fzrwarmqmxsfjd8e471b','jd79pcthc0pjgj9pm52z9wvzfx8epeks'];
 const SEEDS=['js79pdyscdxgjz414n9jjae7jh8gkwp3','js7c1k16k67nkxn9bfkms9wmsh8gh91d','js7dv3bgd9cyt3zjygmhdfxn498gf453','js7d3e97gbkfsnm3fycnean4p58gd5sy','js7cn9fsy3jw9baevt91zafxv58gghws','js72daynta40h954jxmytrgfq18gf8kf','js75751jr4hjs4ahpt6vx1h4gx8geycn','js7abm3rmj1d39nynfefh1cwx58gc37k'];
 export async function syncPlayers({output=resolve(ROOT,'data/player-updates.json'),now=new Date().toISOString(),fetchImpl=fetch,skipKnown=false}={}){
  const catalog=JSON.parse(await readFile(resolve(ROOT,'data/siteData.json'),'utf8')),seriesIndex=JSON.parse(await readFile(resolve(ROOT,'data/competitive-results.json'),'utf8')).series;
