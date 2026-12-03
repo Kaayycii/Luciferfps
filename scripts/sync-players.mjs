@@ -2,18 +2,37 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const ROOT=resolve(fileURLToPath(new URL('..',import.meta.url)));
-const decode=s=>s.replace(/&(?:amp|lt|gt|quot|apos|#39|nbsp);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&apos;':"'",'&#39;':"'",'&nbsp;':' '}[x])).replace(/&#([0-9]+);/g,(_,n)=>String.fromCodePoint(Number(n)));
+const decode=s=>s.replace(/&(?:amp|lt|gt|quot|apos|#39|nbsp);/g,x=>({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&apos;':"'",'&#39;':"'",'&nbsp;':' '}[x])).replace(/&#([0-9]+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));
 function parse(h){h=h.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');const root={tag:'root',attrs:{},children:[]},stack=[root];for(const m of h.matchAll(/<!--[\s\S]*?-->|<[^>]+>|[^<]+/g)){const t=m[0];if(t.startsWith('<!--')||t.startsWith('<!'))continue;if(t.startsWith('</')){const tag=t.slice(2,-1).trim().toLowerCase();let i=stack.length-1;while(i>0&&stack[i].tag!==tag)i--;if(i>0)stack.length=i;continue;}if(t[0]==='<'){const tag=t.match(/^<([\w-]+)/)?.[1]?.toLowerCase();if(!tag)continue;const attrs={};for(const a of t.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)')/g))attrs[a[1]]=decode(a[2]??a[3]);const node={tag,attrs,children:[],parent:stack.at(-1)};node.parent.children.push(node);if(!/^(area|base|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)$/.test(tag)&&!t.endsWith('/>'))stack.push(node);}else stack.at(-1).children.push(decode(t));}return root;}
 const all=(n,p)=>{let result=[];if(typeof n==='string')return result;if(p(n))result.push(n);for(const child of n.children)result.push(...all(child,p));return result;};const text=n=>typeof n==='string'?n:n.children.map(text).join('');
 
 const key=value=>String(value||'').normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g,'');
+export function parseMatchMaps(html, scoreboard, catalog) {
+ const root=parse(html), cards=all(root,n=>/^match-game-[0-9]+$/.test(n.attrs.id||''));
+ if(cards.length!==scoreboard.scoreA+scoreboard.scoreB)throw Error('Map count conflicts with the series score');
+ let winsA=0,winsB=0;
+ const maps=cards.map((card,index)=>{
+  if(card.attrs.id!=='match-game-'+(index+1))throw Error('Map sequence changed');
+  const labels=all(card,n=>n.tag==='p'&&n.attrs.class==='text-xs font-bold sm:text-sm');
+  const mapName=text(labels[0]||'').trim();const matches=catalog.maps.filter(m=>key(m.name)===key(mapName));if(matches.length!==1)throw Error('Unknown map '+mapName);
+  const winNode=all(card,n=>n.tag==='span'&&n.attrs.class==='truncate')[0], winner=text(winNode||'').trim();
+  const scoreNode=all(card,n=>n.tag==='span'&&n.attrs.class==='inline-flex items-center')[0];const parts=scoreNode?all(scoreNode,n=>n.tag==='span').slice(1).map(n=>text(n).trim()):[];
+  if(parts.length!==3||!/^\d+$/.test(parts[0])||parts[1]!=='-'||!/^\d+$/.test(parts[2]))throw Error('Map score is unavailable');
+  const a=Number(parts[0]),b=Number(parts[2]), isA=key(winner)===key(scoreboard.teamA), isB=key(winner)===key(scoreboard.teamB);
+  if((!isA&&!isB)||a===b||(isA&&a<b)||(isB&&b<a))throw Error('Map winner or score orientation is uncertain');
+  if(isA)winsA++;else winsB++;
+  return {name:matches[0].name,mapId:matches[0].id,scoreA:a,scoreB:b,winner:isA?scoreboard.teamA:scoreboard.teamB};
+ });
+ if(winsA!==scoreboard.scoreA||winsB!==scoreboard.scoreB)throw Error('Map winners conflict with series score');
+ return maps;
+}
 export function parsePlayerScoreboard(html, {id, sourceUrl, catalog, seriesIndex}) {
  if(typeof html!=='string'||html.length>4000000) throw Error('Scoreboard exceeds the supported size');
  const root=parse(html),content=text(root);
  if(!content.includes('FINAL')||!content.includes('Combined stats')) throw Error('Completed combined-series scoreboard is unavailable');
  const title=all(root,n=>n.tag==='title').map(text)[0]||'';
  const sides=title.replace(/\s*\| MRVL$/,'').split(' vs ');if(sides.length!==2)throw Error('Match title contract changed');
- const findTeam=name=>{const wanted=key(name);return wanted?catalog.teams.find(team=>[team.id,team.name,team.shortName,...(team.aliases||[])].some(alias=>alias&&key(alias)===wanted)):undefined;};
+ const findTeam=name=>{const wanted=key(name);if(!wanted)return undefined;const known=catalog.teams.find(team=>[team.id,team.name,team.shortName,...(team.aliases||[])].some(alias=>alias&&key(alias)===wanted));if(known)return known;const found=new Map();for(const match of seriesIndex){for(const side of ['A','B'])if(key(match['team'+side])===wanted&&match['team'+side+'Id'])found.set(match['team'+side+'Id'],{id:match['team'+side+'Id'],name:match['team'+side]});}return found.size===1?[...found.values()][0]:undefined;};
  const ta=findTeam(sides[0]),tb=findTeam(sides[1]);if(!ta||!tb||ta.id===tb.id)throw Error('Unknown team identity');
  const header=all(root,n=>n.attrs['data-sentry-component']==='MatchDetailPage')[0];
  const scoreNodes=all(header,n=>n.tag==='div'&&n.attrs.class==='text-lg font-bold leading-none tabular-nums');

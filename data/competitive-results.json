@@ -9036,8 +9036,31 @@
       "sourceUrl": "https://estnn.com/marvel-rivals-ignite-2026-grand-finals-bracket-teams-results/",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "Hell's Heaven",
+          "mapId": "hell-s-heaven",
+          "scoreA": 0,
+          "scoreB": 2,
+          "winner": "Natus Vincere"
+        },
+        {
+          "name": "Midtown",
+          "mapId": "midtown",
+          "scoreA": 6,
+          "scoreB": 5,
+          "winner": "FlyQuest"
+        },
+        {
+          "name": "Hall of Djalia",
+          "mapId": "hall-of-djalia",
+          "scoreA": 2,
+          "scoreB": 1,
+          "winner": "FlyQuest"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js77v16bahbpaap76bmfq525wx8k01zv?game=null"
     },
     {
       "id": "ignite26-grand-finals-34",
@@ -9289,8 +9312,31 @@
       "sourceUrl": "https://clutchscore.com.tr/en/tournaments/2877",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "Hell's Heaven",
+          "mapId": "hell-s-heaven",
+          "scoreA": 1,
+          "scoreB": 2,
+          "winner": "Swamp Gaming"
+        },
+        {
+          "name": "Arakko",
+          "mapId": "arakko",
+          "scoreA": 3,
+          "scoreB": 1,
+          "winner": "Natus Vincere"
+        },
+        {
+          "name": "Central Park",
+          "mapId": "central-park",
+          "scoreA": 3,
+          "scoreB": 2,
+          "winner": "Natus Vincere"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js78jbanx9p442kz8w5f21qc1s8jdj8t?game=null"
     },
     {
       "id": "ignite26-grand-finals-22",
@@ -9450,8 +9496,31 @@
       "sourceUrl": "https://clutchscore.com.tr/en/tournaments/2877",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "Birnin T'Challa",
+          "mapId": "birnin-t-challa",
+          "scoreA": 2,
+          "scoreB": 0,
+          "winner": "100 Thieves"
+        },
+        {
+          "name": "Central Park",
+          "mapId": "central-park",
+          "scoreA": 1,
+          "scoreB": 2,
+          "winner": "Monarch"
+        },
+        {
+          "name": "Spider-Islands",
+          "mapId": "spider-islands",
+          "scoreA": 2,
+          "scoreB": 1,
+          "winner": "100 Thieves"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js7926sszwj0ag2n1had31qkn98jcmcp?game=null"
     },
     {
       "id": "ignite26-grand-finals-29",
@@ -9473,8 +9542,31 @@
       "sourceUrl": "https://clutchscore.com.tr/en/tournaments/2877",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "God Quarry",
+          "mapId": "god-quarry",
+          "scoreA": 2,
+          "scoreB": 0,
+          "winner": "aimerz+ Esports"
+        },
+        {
+          "name": "Central Park",
+          "mapId": "central-park",
+          "scoreA": 0,
+          "scoreB": 1,
+          "winner": "Gen.G Esports"
+        },
+        {
+          "name": "Museum of Contemplation",
+          "mapId": "museum-of-contemplation",
+          "scoreA": 1,
+          "scoreB": 2,
+          "winner": "Gen.G Esports"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js7bh3r28eq9xn0am0bh2yr42n8jcv9q?game=null"
     },
     {
       "id": "ignite26-grand-finals-30",
@@ -9703,8 +9795,31 @@
       "sourceUrl": "https://clutchscore.com.tr/en/tournaments/2877",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "Krakoa",
+          "mapId": "krakoa",
+          "scoreA": 2,
+          "scoreB": 0,
+          "winner": "Gen.G Esports"
+        },
+        {
+          "name": "Arakko",
+          "mapId": "arakko",
+          "scoreA": 2,
+          "scoreB": 3,
+          "winner": "Natus Vincere"
+        },
+        {
+          "name": "Central Park",
+          "mapId": "central-park",
+          "scoreA": 1,
+          "scoreB": 0,
+          "winner": "Gen.G Esports"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js71j6vz5yznk1mm32ed9nzws18jd4na?game=null"
     },
     {
       "id": "ignite26-grand-finals-20",
@@ -9933,8 +10048,31 @@
       "sourceUrl": "https://clutchscore.com.tr/en/tournaments/2877",
       "sourceId": "grand-finals-2026",
       "vodUrl": null,
-      "maps": [],
-      "breakdownComplete": false
+      "maps": [
+        {
+          "name": "Hell's Heaven",
+          "mapId": "hell-s-heaven",
+          "scoreA": 1,
+          "scoreB": 2,
+          "winner": "Gen.G Esports"
+        },
+        {
+          "name": "Heart of Heaven",
+          "mapId": "heart-of-heaven",
+          "scoreA": 3,
+          "scoreB": 2,
+          "winner": "FlyQuest"
+        },
+        {
+          "name": "Spider-Islands",
+          "mapId": "spider-islands",
+          "scoreA": 4,
+          "scoreB": 3,
+          "winner": "FlyQuest"
+        }
+      ],
+      "breakdownComplete": true,
+      "mapSourceUrl": "https://www.mrvl.net/matches/js7arh84nkze08w2r0rd4cct318jc94t?game=null"
     },
     {
       "id": "ignite26-grand-finals-9",

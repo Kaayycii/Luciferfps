@@ -36,6 +36,8 @@ jobs:
         run: npm run competitive:sync
       - name: Refresh independently published individual series scoreboards
         run: npm run players:sync
+      - name: Refresh verified Grand Finals map breakdowns
+        run: node scripts/sync-grand-finals-maps.mjs
       - name: Read public feeds and preserve last good snapshot on failure
         continue-on-error: true
         run: npm run sync

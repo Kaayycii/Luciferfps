@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T20:18:48.712Z",
+  "checkedAt": "2026-12-03T20:21:58.872Z",
   "latestMatchAt": "2026-11-29T00:00:00.000Z",
   "scope": "Independently published combined-series player scoreboards; partial event coverage",
   "source": "https://www.mrvl.net/",
@@ -5921,6 +5921,537 @@
       ]
     },
     {
+      "id": "js7ez94xznsv5n9wk0034272m18jc4kh",
+      "date": "2026-11-25",
+      "scheduledAt": "2026-11-25T00:00:00.000Z",
+      "event": "Ignite 2026 Grand Finals",
+      "region": "International",
+      "teamA": "aimerz+ Esports",
+      "teamB": "FlyQuest",
+      "scoreA": 0,
+      "scoreB": 2,
+      "winner": "FlyQuest",
+      "mapCount": 2,
+      "sourceUrl": "https://www.mrvl.net/matches/js7ez94xznsv5n9wk0034272m18jc4kh?game=null",
+      "recordType": "combined-series-scoreboard",
+      "players": [
+        {
+          "name": "Blur",
+          "sourceName": "blur",
+          "sourcePlayerId": "jx787x4xmdemgfs1zs2vr5c12x815byq",
+          "directoryId": "blur-cd83e673",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Devil Dinosaur",
+            "Venom"
+          ],
+          "kills": 35,
+          "deaths": 13,
+          "assists": 30,
+          "finalHits": 4,
+          "damage": 43482,
+          "damageTaken": 91469,
+          "healing": 0
+        },
+        {
+          "name": "DRP",
+          "sourceName": "DRP",
+          "sourcePlayerId": "jx74avv3ypzzyj1b8pb1wgq7ms814k1m",
+          "directoryId": "drp-1f2971db",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Magneto",
+            "Groot",
+            "Emma Frost"
+          ],
+          "kills": 39,
+          "deaths": 12,
+          "assists": 10,
+          "finalHits": 13,
+          "damage": 31675,
+          "damageTaken": 58830,
+          "healing": 571
+        },
+        {
+          "name": "Tanuki",
+          "sourceName": "Tanuki",
+          "sourcePlayerId": "jx75c555n7kjvvdq7gsvsnfrm9814mdn",
+          "directoryId": "tanuki-e36645df",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Winter Soldier",
+            "Cyclops",
+            "Doctor Strange"
+          ],
+          "kills": 42,
+          "deaths": 12,
+          "assists": 13,
+          "finalHits": 25,
+          "damage": 48206,
+          "damageTaken": 19457,
+          "healing": 0
+        },
+        {
+          "name": "Wealthy",
+          "sourceName": "Wealthy",
+          "sourcePlayerId": "jx7ak8xrv97jq8mpz98dgyz0hn815rc2",
+          "directoryId": "wealthy-ebe6884b",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Psylocke"
+          ],
+          "kills": 46,
+          "deaths": 9,
+          "assists": 3,
+          "finalHits": 14,
+          "damage": 46487,
+          "damageTaken": 15518,
+          "healing": 0
+        },
+        {
+          "name": "Alx",
+          "sourceName": "Alx",
+          "sourcePlayerId": "jx79449cmn0s44n5c1ftg4gw6s81441e",
+          "directoryId": "alx-70401682",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Luna Snow"
+          ],
+          "kills": 33,
+          "deaths": 10,
+          "assists": 41,
+          "finalHits": 7,
+          "damage": 18530,
+          "damageTaken": 18671,
+          "healing": 48765
+        },
+        {
+          "name": "twtsy",
+          "sourceName": "twtsy",
+          "sourcePlayerId": "jx71f7q18dq052gmc9dmbrfha5814mw2",
+          "directoryId": "twtsy-3d0718f0",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Nightcrawler",
+            "Jeff the Land Shark"
+          ],
+          "kills": 30,
+          "deaths": 12,
+          "assists": 45,
+          "finalHits": 4,
+          "damage": 12890,
+          "damageTaken": 11599,
+          "healing": 51349
+        },
+        {
+          "name": "Teki",
+          "sourceName": "teki",
+          "sourcePlayerId": "jx77nha1j86esy5n4qg1sefss181569b",
+          "directoryId": "teki-a34f61f9",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Vanguard",
+          "heroes": [
+            "Emma Frost",
+            "Groot",
+            "Devil Dinosaur"
+          ],
+          "kills": 39,
+          "deaths": 9,
+          "assists": 11,
+          "finalHits": 9,
+          "damage": 33406,
+          "damageTaken": 83032,
+          "healing": 434
+        },
+        {
+          "name": "Tonez",
+          "sourceName": "Tonez",
+          "sourcePlayerId": "jx74nhyy93rm5cz639hk8d22nd81474k",
+          "directoryId": "tonez-492c61cc",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Vanguard",
+          "heroes": [
+            "Venom",
+            "Doctor Strange",
+            "Devil Dinosaur"
+          ],
+          "kills": 38,
+          "deaths": 11,
+          "assists": 6,
+          "finalHits": 9,
+          "damage": 36139,
+          "damageTaken": 61870,
+          "healing": 172
+        },
+        {
+          "name": "Reedis",
+          "sourceName": "Reedis",
+          "sourcePlayerId": "jx7e3nv2aqz4yn3sq3cmaztrm98147xr",
+          "directoryId": "reedis-468a4a77",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Duelist",
+          "heroes": [
+            "Daredevil",
+            "Adam Warlock",
+            "Ultron"
+          ],
+          "kills": 45,
+          "deaths": 12,
+          "assists": 29,
+          "finalHits": 17,
+          "damage": 24279,
+          "damageTaken": 21771,
+          "healing": 9956
+        },
+        {
+          "name": "touzii",
+          "sourceName": "Touzii",
+          "sourcePlayerId": "jx77q75a2b3dj0z5ct68kqqhsd815dg3",
+          "directoryId": "touzii-7b04903c",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Duelist",
+          "heroes": [
+            "Winter Soldier",
+            "Magneto",
+            "Psylocke"
+          ],
+          "kills": 46,
+          "deaths": 11,
+          "assists": 11,
+          "finalHits": 23,
+          "damage": 46107,
+          "damageTaken": 35348,
+          "healing": 44
+        },
+        {
+          "name": "Avery",
+          "sourceName": "Avery",
+          "sourcePlayerId": "jx7azf2erc81t8mc4dw9qwyxhx814cxy",
+          "directoryId": "avery-0deb09fd",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Strategist",
+          "heroes": [
+            "Mantis",
+            "Gambit"
+          ],
+          "kills": 26,
+          "deaths": 13,
+          "assists": 49,
+          "finalHits": 7,
+          "damage": 17662,
+          "damageTaken": 14844,
+          "healing": 54154
+        },
+        {
+          "name": "Velocity",
+          "sourceName": "Velocity",
+          "sourcePlayerId": "jx7eq2h6e2z0mvzezrset5mcyd814ab5",
+          "directoryId": "velocity-8965cdc7",
+          "team": "FlyQuest",
+          "teamId": "flyquest",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman",
+            "Gambit",
+            "Nightcrawler"
+          ],
+          "kills": 29,
+          "deaths": 11,
+          "assists": 47,
+          "finalHits": 3,
+          "damage": 19732,
+          "damageTaken": 21857,
+          "healing": 61360
+        }
+      ]
+    },
+    {
+      "id": "js7bh3r28eq9xn0am0bh2yr42n8jcv9q",
+      "date": "2026-11-25",
+      "scheduledAt": "2026-11-25T00:00:00.000Z",
+      "event": "Ignite 2026 Grand Finals",
+      "region": "International",
+      "teamA": "Gen.G Esports",
+      "teamB": "aimerz+ Esports",
+      "scoreA": 2,
+      "scoreB": 1,
+      "winner": "Gen.G Esports",
+      "mapCount": 3,
+      "sourceUrl": "https://www.mrvl.net/matches/js7bh3r28eq9xn0am0bh2yr42n8jcv9q?game=null",
+      "recordType": "combined-series-scoreboard",
+      "players": [
+        {
+          "name": "Duep",
+          "sourceName": "duep",
+          "sourcePlayerId": "jx795fcekbbdrpvfkthbbxgpxn814a61",
+          "directoryId": "duep-f1220ab4",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Vanguard",
+          "heroes": [
+            "Rogue",
+            "Groot",
+            "Magneto"
+          ],
+          "kills": 50,
+          "deaths": 11,
+          "assists": 7,
+          "finalHits": 25,
+          "damage": 45503,
+          "damageTaken": 83484,
+          "healing": 1068
+        },
+        {
+          "name": "Zenstarry",
+          "sourceName": "Zenstarry",
+          "sourcePlayerId": "jx76vxmhkxhta65pr5f190dxgn8159q4",
+          "directoryId": "zenstarry-397b0774",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Vanguard",
+          "heroes": [
+            "Peni Parker",
+            "Hulk",
+            "Venom"
+          ],
+          "kills": 55,
+          "deaths": 10,
+          "assists": 29,
+          "finalHits": 14,
+          "damage": 30975,
+          "damageTaken": 59849,
+          "healing": 2817
+        },
+        {
+          "name": "Bobo",
+          "sourceName": "Bobo",
+          "sourcePlayerId": "jx7ar4k280d4tpsekr349dwgcx814ban",
+          "directoryId": "bobo-efb4aa15",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Duelist",
+          "heroes": [
+            "Magneto",
+            "Doctor Strange",
+            "Psylocke"
+          ],
+          "kills": 38,
+          "deaths": 13,
+          "assists": 16,
+          "finalHits": 21,
+          "damage": 35110,
+          "damageTaken": 56163,
+          "healing": 0
+        },
+        {
+          "name": "FMCL",
+          "sourceName": "FMCL",
+          "sourcePlayerId": "jx75r9mkm321403x2z1y5q6ge5814a1n",
+          "directoryId": "fmcl-ccc47cb6",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Duelist",
+          "heroes": [
+            "Wolverine",
+            "Daredevil",
+            "Ultron"
+          ],
+          "kills": 37,
+          "deaths": 13,
+          "assists": 21,
+          "finalHits": 15,
+          "damage": 27689,
+          "damageTaken": 27446,
+          "healing": 11294
+        },
+        {
+          "name": "Salvation",
+          "sourceName": "Salvation",
+          "sourcePlayerId": "jx7127ph2xj5fdc6a4a5wqg60s8150b6",
+          "directoryId": "salvation-9b60e056",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Strategist",
+          "heroes": [
+            "Gambit",
+            "Mantis",
+            "Invisible Woman"
+          ],
+          "kills": 25,
+          "deaths": 13,
+          "assists": 51,
+          "finalHits": 6,
+          "damage": 17294,
+          "damageTaken": 13738,
+          "healing": 53180
+        },
+        {
+          "name": "Skittles",
+          "sourceName": "Skittles",
+          "sourcePlayerId": "jx7355dyfnfgdah4ew7s7vb3bs814gwe",
+          "directoryId": "skittles-6f4aeca1",
+          "team": "Gen.G Esports",
+          "teamId": "geng",
+          "role": "Strategist",
+          "heroes": [
+            "Nightcrawler",
+            "Loki",
+            "Gambit"
+          ],
+          "kills": 30,
+          "deaths": 12,
+          "assists": 57,
+          "finalHits": 3,
+          "damage": 12913,
+          "damageTaken": 13667,
+          "healing": 70826
+        },
+        {
+          "name": "Blur",
+          "sourceName": "blur",
+          "sourcePlayerId": "jx787x4xmdemgfs1zs2vr5c12x815byq",
+          "directoryId": "blur-cd83e673",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Emma Frost",
+            "Groot",
+            "Rogue"
+          ],
+          "kills": 42,
+          "deaths": 14,
+          "assists": 8,
+          "finalHits": 12,
+          "damage": 40972,
+          "damageTaken": 74081,
+          "healing": 1125
+        },
+        {
+          "name": "DRP",
+          "sourceName": "DRP",
+          "sourcePlayerId": "jx74avv3ypzzyj1b8pb1wgq7ms814k1m",
+          "directoryId": "drp-1f2971db",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Magneto",
+            "Groot",
+            "Angela"
+          ],
+          "kills": 33,
+          "deaths": 12,
+          "assists": 9,
+          "finalHits": 10,
+          "damage": 37574,
+          "damageTaken": 71428,
+          "healing": 432
+        },
+        {
+          "name": "Tanuki",
+          "sourceName": "Tanuki",
+          "sourcePlayerId": "jx75c555n7kjvvdq7gsvsnfrm9814mdn",
+          "directoryId": "tanuki-e36645df",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Wolverine",
+            "Ultron",
+            "Cyclops"
+          ],
+          "kills": 35,
+          "deaths": 15,
+          "assists": 21,
+          "finalHits": 11,
+          "damage": 37512,
+          "damageTaken": 21967,
+          "healing": 9273
+        },
+        {
+          "name": "Wealthy",
+          "sourceName": "Wealthy",
+          "sourcePlayerId": "jx7ak8xrv97jq8mpz98dgyz0hn815rc2",
+          "directoryId": "wealthy-ebe6884b",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Elsa Bloodstone",
+            "Winter Soldier",
+            "Hela"
+          ],
+          "kills": 56,
+          "deaths": 12,
+          "assists": 7,
+          "finalHits": 29,
+          "damage": 61945,
+          "damageTaken": 20985,
+          "healing": 0
+        },
+        {
+          "name": "Alx",
+          "sourceName": "Alx",
+          "sourcePlayerId": "jx79449cmn0s44n5c1ftg4gw6s81441e",
+          "directoryId": "alx-70401682",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman",
+            "Loki",
+            "Mantis"
+          ],
+          "kills": 23,
+          "deaths": 14,
+          "assists": 47,
+          "finalHits": 3,
+          "damage": 16166,
+          "damageTaken": 24498,
+          "healing": 48460
+        },
+        {
+          "name": "twtsy",
+          "sourceName": "twtsy",
+          "sourcePlayerId": "jx71f7q18dq052gmc9dmbrfha5814mw2",
+          "directoryId": "twtsy-3d0718f0",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Mantis",
+            "Nightcrawler",
+            "Rocket Raccoon"
+          ],
+          "kills": 22,
+          "deaths": 18,
+          "assists": 49,
+          "finalHits": 6,
+          "damage": 15140,
+          "damageTaken": 16755,
+          "healing": 39989
+        }
+      ]
+    },
+    {
       "id": "js79kmt3kp40eezmc79f4aykbd8jdrt7",
       "date": "2026-11-24",
       "scheduledAt": "2026-11-24T00:00:00.000Z",
@@ -8043,6 +8574,261 @@
           "damage": 10710,
           "damageTaken": 20678,
           "healing": 55486
+        }
+      ]
+    },
+    {
+      "id": "js79xdt5f1a3n83ynxznjha42h8jcfe1",
+      "date": "2026-11-24",
+      "scheduledAt": "2026-11-24T00:00:00.000Z",
+      "event": "Ignite 2026 Grand Finals",
+      "region": "International",
+      "teamA": "aimerz+ Esports",
+      "teamB": "ACONYX Esports",
+      "scoreA": 2,
+      "scoreB": 0,
+      "winner": "aimerz+ Esports",
+      "mapCount": 2,
+      "sourceUrl": "https://www.mrvl.net/matches/js79xdt5f1a3n83ynxznjha42h8jcfe1?game=null",
+      "recordType": "combined-series-scoreboard",
+      "players": [
+        {
+          "name": "Blur",
+          "sourceName": "blur",
+          "sourcePlayerId": "jx787x4xmdemgfs1zs2vr5c12x815byq",
+          "directoryId": "blur-cd83e673",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Devil Dinosaur"
+          ],
+          "kills": 38,
+          "deaths": 6,
+          "assists": 32,
+          "finalHits": 6,
+          "damage": 33210,
+          "damageTaken": 82736,
+          "healing": 0
+        },
+        {
+          "name": "DRP",
+          "sourceName": "DRP",
+          "sourcePlayerId": "jx74avv3ypzzyj1b8pb1wgq7ms814k1m",
+          "directoryId": "drp-1f2971db",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Angela",
+            "Magneto",
+            "Groot"
+          ],
+          "kills": 26,
+          "deaths": 4,
+          "assists": 6,
+          "finalHits": 10,
+          "damage": 18798,
+          "damageTaken": 29376,
+          "healing": 132
+        },
+        {
+          "name": "Tanuki",
+          "sourceName": "Tanuki",
+          "sourcePlayerId": "jx75c555n7kjvvdq7gsvsnfrm9814mdn",
+          "directoryId": "tanuki-e36645df",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Wolverine"
+          ],
+          "kills": 28,
+          "deaths": 8,
+          "assists": 8,
+          "finalHits": 8,
+          "damage": 22328,
+          "damageTaken": 23636,
+          "healing": 392
+        },
+        {
+          "name": "Wealthy",
+          "sourceName": "Wealthy",
+          "sourcePlayerId": "jx7ak8xrv97jq8mpz98dgyz0hn815rc2",
+          "directoryId": "wealthy-ebe6884b",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Psylocke"
+          ],
+          "kills": 48,
+          "deaths": 4,
+          "assists": 0,
+          "finalHits": 30,
+          "damage": 39076,
+          "damageTaken": 11172,
+          "healing": 0
+        },
+        {
+          "name": "Alx",
+          "sourceName": "Alx",
+          "sourcePlayerId": "jx79449cmn0s44n5c1ftg4gw6s81441e",
+          "directoryId": "alx-70401682",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman",
+            "Doctor Strange",
+            "Jeff the Land Shark"
+          ],
+          "kills": 28,
+          "deaths": 6,
+          "assists": 44,
+          "finalHits": 0,
+          "damage": 14832,
+          "damageTaken": 24988,
+          "healing": 46908
+        },
+        {
+          "name": "twtsy",
+          "sourceName": "twtsy",
+          "sourcePlayerId": "jx71f7q18dq052gmc9dmbrfha5814mw2",
+          "directoryId": "twtsy-3d0718f0",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Nightcrawler"
+          ],
+          "kills": 26,
+          "deaths": 4,
+          "assists": 40,
+          "finalHits": 6,
+          "damage": 10616,
+          "damageTaken": 8118,
+          "healing": 45134
+        },
+        {
+          "name": "elsa",
+          "sourceName": "Elsa",
+          "sourcePlayerId": "jx7ejwvsjwcs480sbvcy8kq8w18709g2",
+          "directoryId": "elsa-a1f47897",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Unreported",
+          "heroes": [
+            "Emma Frost",
+            "Venom",
+            "Doctor Strange"
+          ],
+          "kills": 18,
+          "deaths": 6,
+          "assists": 4,
+          "finalHits": 2,
+          "damage": 20550,
+          "damageTaken": 52566,
+          "healing": 0
+        },
+        {
+          "name": "Hetlot",
+          "sourceName": "HetLot",
+          "sourcePlayerId": "jx70q18238x785de7aha5xtv95814z9f",
+          "directoryId": "hetlot-2ec0ec79",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Vanguard",
+          "heroes": [
+            "Devil Dinosaur",
+            "The Hood",
+            "Doctor Strange"
+          ],
+          "kills": 14,
+          "deaths": 16,
+          "assists": 6,
+          "finalHits": 4,
+          "damage": 29606,
+          "damageTaken": 57288,
+          "healing": 62
+        },
+        {
+          "name": "Kami",
+          "sourceName": "Kami",
+          "sourcePlayerId": "jx7b7vqwd5wwd4r6wzgw54ncnd81562n",
+          "directoryId": "kami-b8810057",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Duelist",
+          "heroes": [
+            "Daredevil",
+            "Psylocke"
+          ],
+          "kills": 20,
+          "deaths": 12,
+          "assists": 0,
+          "finalHits": 8,
+          "damage": 16670,
+          "damageTaken": 10920,
+          "healing": 0
+        },
+        {
+          "name": "TAROCOOK1E",
+          "sourceName": "TAROCOOK1E",
+          "sourcePlayerId": "jx71fr34he9n0k3w9bmx0pgcm5815rn1",
+          "directoryId": "tarocook1e-7b9cfdff",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Duelist",
+          "heroes": [
+            "Phoenix",
+            "Winter Soldier"
+          ],
+          "kills": 20,
+          "deaths": 12,
+          "assists": 4,
+          "finalHits": 12,
+          "damage": 39712,
+          "damageTaken": 15154,
+          "healing": 160
+        },
+        {
+          "name": "Egg tart",
+          "sourceName": "Egg tart",
+          "sourcePlayerId": "jx7bezg7qfr6fs14qkvr363pz1815nv9",
+          "directoryId": "egg-tart-e08ece0e",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman"
+          ],
+          "kills": 12,
+          "deaths": 8,
+          "assists": 18,
+          "finalHits": 2,
+          "damage": 17230,
+          "damageTaken": 16832,
+          "healing": 47142
+        },
+        {
+          "name": "Ghost",
+          "sourceName": "Ghost",
+          "sourcePlayerId": "jx78bgdbg8ebn1e84s3qnqk1b5814q3v",
+          "directoryId": "ghost-df1bc498",
+          "team": "ACONYX Esports",
+          "teamId": "aconyx",
+          "role": "Strategist",
+          "heroes": [
+            "Gambit"
+          ],
+          "kills": 8,
+          "deaths": 6,
+          "assists": 12,
+          "finalHits": 4,
+          "damage": 14652,
+          "damageTaken": 12402,
+          "healing": 40536
         }
       ]
     },
@@ -10428,6 +11214,275 @@
           "damage": 10140,
           "damageTaken": 29136,
           "healing": 72233
+        }
+      ]
+    },
+    {
+      "id": "js7cyrx1z6n5exw925sn055cyh8j7bar",
+      "date": "2026-11-23",
+      "scheduledAt": "2026-11-23T00:00:00.000Z",
+      "event": "Ignite 2026 Grand Finals",
+      "region": "International",
+      "teamA": "Swamp Gaming",
+      "teamB": "aimerz+ Esports",
+      "scoreA": 2,
+      "scoreB": 0,
+      "winner": "Swamp Gaming",
+      "mapCount": 2,
+      "sourceUrl": "https://www.mrvl.net/matches/js7cyrx1z6n5exw925sn055cyh8j7bar?game=null",
+      "recordType": "combined-series-scoreboard",
+      "players": [
+        {
+          "name": "Crazmang",
+          "sourceName": "craZmanG",
+          "sourcePlayerId": "jx76135ha2209symk9a5zr5bpx8141pd",
+          "directoryId": "crazmang-b1c67a8a",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Vanguard",
+          "heroes": [
+            "Angela",
+            "Hulk",
+            "Devil Dinosaur"
+          ],
+          "kills": 57,
+          "deaths": 11,
+          "assists": 27,
+          "finalHits": 15,
+          "damage": 30115,
+          "damageTaken": 59583,
+          "healing": 228
+        },
+        {
+          "name": "Scattergengi",
+          "sourceName": "Scattergengi",
+          "sourcePlayerId": "jx7eawd5xf2wv22h9q4htvtsv5814v25",
+          "directoryId": "scattergengi-65914f83",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Vanguard",
+          "heroes": [
+            "Devil Dinosaur",
+            "Rogue",
+            "Magneto"
+          ],
+          "kills": 62,
+          "deaths": 9,
+          "assists": 44,
+          "finalHits": 15,
+          "damage": 54615,
+          "damageTaken": 117080,
+          "healing": 2948
+        },
+        {
+          "name": "Daes",
+          "sourceName": "Daes",
+          "sourcePlayerId": "jx7eprq8cwye8y2zd489gtj0kn814cnb",
+          "directoryId": "daes-104f66a9",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Duelist",
+          "heroes": [
+            "Doctor Strange",
+            "Winter Soldier",
+            "Wolverine"
+          ],
+          "kills": 48,
+          "deaths": 12,
+          "assists": 13,
+          "finalHits": 21,
+          "damage": 45610,
+          "damageTaken": 51194,
+          "healing": 300
+        },
+        {
+          "name": "Melophobia",
+          "sourceName": "Melophobia",
+          "sourcePlayerId": "jx70edywwyhd1gs1mh7shsj5s58147fz",
+          "directoryId": "melophobia-b3886e85",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Duelist",
+          "heroes": [
+            "Psylocke",
+            "Hela",
+            "Winter Soldier"
+          ],
+          "kills": 59,
+          "deaths": 15,
+          "assists": 4,
+          "finalHits": 20,
+          "damage": 39991,
+          "damageTaken": 17637,
+          "healing": 0
+        },
+        {
+          "name": "Forkydog",
+          "sourceName": "forkydog",
+          "sourcePlayerId": "jx7cm871kjrzyfrp2feq48scsd814by4",
+          "directoryId": "forkydog-5d5de250",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman",
+            "Gambit",
+            "Luna Snow"
+          ],
+          "kills": 48,
+          "deaths": 11,
+          "assists": 67,
+          "finalHits": 8,
+          "damage": 18006,
+          "damageTaken": 31020,
+          "healing": 74749
+        },
+        {
+          "name": "Valentina Eve",
+          "sourceName": "Valentina Eve",
+          "sourcePlayerId": "jx71h5vs08ygtc44xmqfbr4bw9815k0r",
+          "directoryId": "valentina-eve-dd6dd8ab",
+          "team": "Swamp Gaming",
+          "teamId": "swamp",
+          "role": "Strategist",
+          "heroes": [
+            "Nightcrawler",
+            "Luna Snow",
+            "White Fox"
+          ],
+          "kills": 45,
+          "deaths": 8,
+          "assists": 62,
+          "finalHits": 16,
+          "damage": 13597,
+          "damageTaken": 21173,
+          "healing": 71085
+        },
+        {
+          "name": "Blur",
+          "sourceName": "blur",
+          "sourcePlayerId": "jx787x4xmdemgfs1zs2vr5c12x815byq",
+          "directoryId": "blur-cd83e673",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Venom",
+            "Magneto",
+            "Groot"
+          ],
+          "kills": 22,
+          "deaths": 16,
+          "assists": 8,
+          "finalHits": 7,
+          "damage": 44138,
+          "damageTaken": 71130,
+          "healing": 0
+        },
+        {
+          "name": "DRP",
+          "sourceName": "DRP",
+          "sourcePlayerId": "jx74avv3ypzzyj1b8pb1wgq7ms814k1m",
+          "directoryId": "drp-1f2971db",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Vanguard",
+          "heroes": [
+            "Magneto",
+            "Groot",
+            "Angela"
+          ],
+          "kills": 29,
+          "deaths": 15,
+          "assists": 6,
+          "finalHits": 4,
+          "damage": 44934,
+          "damageTaken": 72312,
+          "healing": 1040
+        },
+        {
+          "name": "Tanuki",
+          "sourceName": "Tanuki",
+          "sourcePlayerId": "jx75c555n7kjvvdq7gsvsnfrm9814mdn",
+          "directoryId": "tanuki-e36645df",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Daredevil",
+            "Winter Soldier",
+            "Ultron"
+          ],
+          "kills": 36,
+          "deaths": 14,
+          "assists": 14,
+          "finalHits": 20,
+          "damage": 44106,
+          "damageTaken": 23184,
+          "healing": 8741
+        },
+        {
+          "name": "Wealthy",
+          "sourceName": "Wealthy",
+          "sourcePlayerId": "jx7ak8xrv97jq8mpz98dgyz0hn815rc2",
+          "directoryId": "wealthy-ebe6884b",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Duelist",
+          "heroes": [
+            "Psylocke",
+            "Hela",
+            "Doctor Strange"
+          ],
+          "kills": 48,
+          "deaths": 14,
+          "assists": 1,
+          "finalHits": 26,
+          "damage": 63334,
+          "damageTaken": 24436,
+          "healing": 51
+        },
+        {
+          "name": "Alx",
+          "sourceName": "Alx",
+          "sourcePlayerId": "jx79449cmn0s44n5c1ftg4gw6s81441e",
+          "directoryId": "alx-70401682",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Invisible Woman",
+            "Nightcrawler",
+            "Doctor Strange"
+          ],
+          "kills": 29,
+          "deaths": 16,
+          "assists": 37,
+          "finalHits": 5,
+          "damage": 21786,
+          "damageTaken": 31292,
+          "healing": 47660
+        },
+        {
+          "name": "twtsy",
+          "sourceName": "twtsy",
+          "sourcePlayerId": "jx71f7q18dq052gmc9dmbrfha5814mw2",
+          "directoryId": "twtsy-3d0718f0",
+          "team": "aimerz+ Esports",
+          "teamId": "aimerz-esports",
+          "role": "Strategist",
+          "heroes": [
+            "Mantis",
+            "Nightcrawler",
+            "Luna Snow"
+          ],
+          "kills": 19,
+          "deaths": 20,
+          "assists": 48,
+          "finalHits": 4,
+          "damage": 25759,
+          "damageTaken": 21132,
+          "healing": 49719
         }
       ]
     },
