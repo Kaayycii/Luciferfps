@@ -123,11 +123,23 @@ export async function syncCompetitiveResults({ fetchImpl = fetch, now = new Date
       sources.push({ ...source, state: oldRows.length ? 'last-good' : 'unavailable', error: result.reason.message });
     }
   });
+  // Preserve reviewed competitions managed separately from the Stage 2 adapters.
+  for (const [id, rows] of Object.entries(previous?.sourceSnapshots || {})) {
+    if (RESULT_SOURCES.some(source => source.id === id)) continue;
+    sourceSnapshots[id] = rows;
+    all.push(...rows);
+    const source = previous.sources?.find(item => item.id === id);
+    if (source) sources.push(source);
+  }
   const series = deduplicateSeries(all);
   if (!series.some(row => row.status === 'completed')) throw new Error('No verified competitive results available; refusing empty snapshot');
   const completed = series.filter(row => row.status === 'completed');
   const coverage = { event: 'Marvel Rivals Ignite 2026 Stage 2', completedSeries: completed.length, scheduledSeries: series.filter(row => row.status === 'scheduled').length, awaitingResultSeries: series.filter(row => row.status === 'awaiting-result').length, teams: new Set(series.flatMap(row => [row.teamAId, row.teamBId]).filter(id => id !== 'tbd')).size, mapResults: completed.reduce((sum, row) => sum + row.maps.length, 0), throughDate: completed[0]?.date || null, scope: 'Published series results and available map scores only. This does not refresh player scoreboards, rosters, hero picks, bans or ranked statistics.', attribution: 'Match facts: Esports Watch Guide / Liquipedia, CC BY-SA 3.0. Structured and deduplicated by Lucifer.fps.', licenseUrl: 'https://creativecommons.org/licenses/by-sa/3.0/' };
   const next = { schemaVersion: 1, updatedAt: now, checkedAt: now, latestResultAt: completed[0]?.scheduledAt || null, coverage, sources, corroboration: previous?.corroboration || [], sourceSnapshots, series };
+  if (sourceSnapshots['grand-finals-2026']?.length) {
+    coverage.event = 'IGNITE 2026 Stage 2 and Grand Finals';
+    coverage.scope = 'Published series results and available map scores only. Grand Finals series lack map-level breakdowns; player scoreboards, rosters, hero picks and bans are not inferred.';
+  }
   if (previous && JSON.stringify({ ...next, updatedAt: '', checkedAt: '' }) === JSON.stringify({ ...previous, updatedAt: '', checkedAt: '' })) { console.log(`Competitive results checked: ${completed.length} completed series; unchanged.`); return { changed: false, data: previous, failures }; }
   const temporary = new URL('data/competitive-results.json.tmp', root);
   await writeFile(temporary, `${JSON.stringify(next, null, 2)}\n`);
