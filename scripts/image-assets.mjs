@@ -175,7 +175,7 @@ export async function syncImageAssets() {
       vendor(official.images[1],'heroes',official.url,{maxWidth:480}),
     ]);
     const entity={...previous,name:hero.name,officialName:official.name,sourcePage:official.url,portrait,thumbnail:portrait,art,card,abilities:{...previous.abilities}};
-    for(const key of ['image','thumbnail'])if(hero[key] && portrait)manifest.assets[hero[key]]=portrait;
+    for(const key of ['image','thumbnail'])if(/^https?:\/\//i.test(hero[key] || '') && portrait)manifest.assets[hero[key]]=portrait;
     if(hero.art && art)manifest.assets[hero.art]=art;
     for(const ability of hero.abilities||[]) {
       const matches=detail.abilities.filter(item=>normalize(item.name)===normalize(ability.name));
