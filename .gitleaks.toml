@@ -1,0 +1,12 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "generic-api-key"
+
+  [[rules.allowlists]]
+  description = "Public team-up artwork lookup ID duplicated by the official catalog; not an authentication key"
+  condition = "AND"
+  paths = ['''^data/siteData\.json$''']
+  regexTarget = "line"
+  regexes = ['''^\s*"teamupIcon": "https://api\.arianwever\.com/public-cache-image\.php\?kind=teamup-icon&key=0c90a600d41e1f3c7a493422da86bb96e4fc02fffb9ed06862cf0cc17abd81f9",?$''']
