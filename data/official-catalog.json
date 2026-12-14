@@ -52,6 +52,10 @@
       "sourceUrl": "https://www.marvelrivals.com/20241123/41360_1195649.html"
     },
     {
+      "name": "DRACULA",
+      "sourceUrl": "https://www.marvelrivals.com/heroes/36d3yjxcefa4b/index.html"
+    },
+    {
       "name": "ELSA BLOODSTONE",
       "sourceUrl": "https://www.marvelrivals.com/20260212/41360_1286981.html"
     },
@@ -536,5 +540,5 @@
       "message": "The official hero page lists 13s; the linked balance note lists 12s. These published sources disagree. Verify the current value in-game; the hero-page value has not been silently overwritten."
     }
   ],
-  "updatedAt": "2026-11-13T18:36:04.247Z"
+  "updatedAt": "2026-12-14T23:13:34.052Z"
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T20:18:48.108Z",
-  "checkedAt": "2026-12-03T20:18:48.108Z",
+  "updatedAt": "2026-12-14T23:13:38.012Z",
+  "checkedAt": "2026-12-14T23:13:38.012Z",
   "latestResultAt": "2026-11-29T00:00:00.000Z",
   "coverage": {
     "event": "IGNITE 2026 Stage 2 and Grand Finals",
@@ -21,32 +21,32 @@
       "label": "Ignite 2026 Stage 2 · Americas",
       "region": "NA",
       "url": "https://esportswatchguide.com/marvel-rivals/events/mr-ignite-2026-stage-2-americas/",
-      "state": "ok",
-      "rejectedRows": 0
+      "state": "last-good",
+      "error": "HTTP 403"
     },
     {
       "id": "emea",
       "label": "Ignite 2026 Stage 2 · EMEA",
       "region": "EU",
       "url": "https://esportswatchguide.com/marvel-rivals/events/mr-ignite-2026-stage-2-emea/",
-      "state": "ok",
-      "rejectedRows": 1
+      "state": "last-good",
+      "error": "HTTP 403"
     },
     {
       "id": "china",
       "label": "Ignite 2026 Stage 2 · China",
       "region": "China",
       "url": "https://esportswatchguide.com/marvel-rivals/events/mr-ignite-2026-stage-2-china/",
-      "state": "ok",
-      "rejectedRows": 0
+      "state": "last-good",
+      "error": "HTTP 403"
     },
     {
       "id": "pacific",
       "label": "Ignite 2026 Stage 2 · Pacific",
       "region": "Pacific",
       "url": "https://esportswatchguide.com/marvel-rivals/events/mr-ignite-2026-stage-2-pacific/",
-      "state": "ok",
-      "rejectedRows": 0
+      "state": "last-good",
+      "error": "HTTP 403"
     },
     {
       "id": "pacific-asia",
@@ -54,7 +54,7 @@
       "region": "Asia",
       "url": "https://esportswatchguide.com/marvel-rivals/events/mr-ignite-2026-stage-2-pacific-asia/",
       "state": "last-good",
-      "error": "pacific-asia: results page contract changed"
+      "error": "HTTP 403"
     },
     {
       "id": "grand-finals-2026",

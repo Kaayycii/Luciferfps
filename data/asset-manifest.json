@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "assets": {
+    "/media/heroes/nightcrawler-costume.webp": "/media/heroes/nightcrawler-costume.webp",
     "https://api.arianwever.com/public-cache-image.php?kind=team-logo&key=aaad": "/media/teams/d8dc600350a1421739e2.png",
     "https://api.arianwever.com/public-cache-image.php?kind=team-logo&key=aura_rivals": "/media/teams/15a8668849c114d9036f.png",
     "https://api.arianwever.com/public-cache-image.php?kind=team-logo&key=biharkelonde": "/media/teams/a1ad23dc51bf080438f1.png",
@@ -2329,8 +2330,8 @@
         "name": "Nightcrawler",
         "officialName": "NIGHTCRAWLER",
         "sourcePage": "https://www.marvelrivals.com/heroes/2mpwiwa9ct6hn/index.html",
-        "portrait": "/media/heroes/lord/nightcrawler.png",
-        "thumbnail": "/media/heroes/lord/nightcrawler.png",
+        "portrait": "/media/heroes/b9d60d50595419033a5c.png",
+        "thumbnail": "/media/heroes/b9d60d50595419033a5c.png",
         "art": "/media/heroes/nightcrawler-costume.webp",
         "card": null,
         "abilities": {}
@@ -12503,33 +12504,13 @@
     "localPersonImages": 1
   },
   "source": "Official Marvel Rivals art and public metadata. Textured overhead references: Arian Wever, reused with permission confirmed by the site owner. Game artwork rights remain with Marvel/NetEase and relevant rights holders.",
-  "updatedAt": "2026-11-13T18:35:34.850Z",
+  "updatedAt": "2026-12-14T23:14:18.951Z",
   "failures": [
     {
       "hero": "Adam Warlock",
       "error": "No exact official catalog match"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/023s6ao1s3qto/card-image_8aa2ff28.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198106.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/023s6ao1s3qto/card-image_8aa2ff28.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198106.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/2g4bea0bj96lx/card-image_e321be87.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250911/41360_1258873.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/2g4bea0bj96lx/card-image_e321be87.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250911/41360_1258873.html"
-    },
-    {
       "url": "https://www.marvelrivals.com/img/heroes/2se8196a55ypo/card-image_678c485e.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195677.html"
@@ -12540,24 +12521,14 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195677.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/2la9l05kjlraq/card-image_686d9071.png",
+      "url": "https://www.marvelrivals.com/img/heroes/023s6ao1s3qto/card-image_8aa2ff28.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195652.html"
+      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198106.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/2la9l05kjlraq/card-image_686d9071.png",
+      "url": "https://www.marvelrivals.com/img/heroes/023s6ao1s3qto/card-image_8aa2ff28.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195652.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/26wq9lvvt43cn/card-image_0ccd51b5.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198095.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/26wq9lvvt43cn/card-image_0ccd51b5.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198095.html"
+      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198106.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/03kacngf2fr99/card-image_3cd41880.png",
@@ -12570,9 +12541,9 @@
       "sourcePage": "https://www.marvelrivals.com/20260416/41360_1296480.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0fiivwpc3axbz/card-image_2e1f1caf.png",
+      "url": "https://www.marvelrivals.com/img/heroes/34s5ggd4at7n9/card-image_b0c37600.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260611/41360_1303977.html"
+      "sourcePage": "https://www.marvelrivals.com/20250808/41360_1252733.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/34s5ggd4at7n9/card-image_b0c37600.png",
@@ -12580,14 +12551,54 @@
       "sourcePage": "https://www.marvelrivals.com/20250808/41360_1252733.html"
     },
     {
+      "url": "https://www.marvelrivals.com/img/heroes/2g4bea0bj96lx/card-image_e321be87.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250911/41360_1258873.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/2g4bea0bj96lx/card-image_e321be87.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250911/41360_1258873.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/26wq9lvvt43cn/card-image_0ccd51b5.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198095.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/26wq9lvvt43cn/card-image_0ccd51b5.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198095.html"
+    },
+    {
       "url": "https://www.marvelrivals.com/img/heroes/0fiivwpc3axbz/card-image_2e1f1caf.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20260611/41360_1303977.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/34s5ggd4at7n9/card-image_b0c37600.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2la9l05kjlraq/card-image_686d9071.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250808/41360_1252733.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195652.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/0fiivwpc3axbz/card-image_2e1f1caf.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20260611/41360_1303977.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/2la9l05kjlraq/card-image_686d9071.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195652.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1udf35cfda1w5/card-image_e0b5f449.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20260514/41360_1300391.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1udf35cfda1w5/card-image_e0b5f449.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20260514/41360_1300391.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/0ecye05qgza4p/card-image_d2162092.png",
@@ -12610,14 +12621,14 @@
       "sourcePage": "https://www.marvelrivals.com/20260115/41360_1281973.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1udf35cfda1w5/card-image_e0b5f449.png",
+      "url": "https://www.marvelrivals.com/img/heroes/1885sylnb9foa/card-image_02001222.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260514/41360_1300391.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195649.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1udf35cfda1w5/card-image_e0b5f449.png",
+      "url": "https://www.marvelrivals.com/img/heroes/1885sylnb9foa/card-image_02001222.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260514/41360_1300391.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195649.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/1a68bjjit9agr/card-image_b5a3e5e1.png",
@@ -12630,34 +12641,14 @@
       "sourcePage": "https://www.marvelrivals.com/20260212/41360_1286981.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1885sylnb9foa/card-image_02001222.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3srgsedhnqwpy/card-image_e28af8be.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195649.html"
+      "sourcePage": "https://www.marvelrivals.com/20260911/41360_1313617.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1885sylnb9foa/card-image_02001222.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3srgsedhnqwpy/card-image_e28af8be.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195649.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/1zvubw4gcz9v9/card-image_2cf2ec66.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250408/41360_1225547.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/1zvubw4gcz9v9/card-image_2cf2ec66.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250408/41360_1225547.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/1e3akq165rqt0/card-image_f6ec2273.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20251114/41360_1270998.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/1e3akq165rqt0/card-image_f6ec2273.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20251114/41360_1270998.html"
+      "sourcePage": "https://www.marvelrivals.com/20260911/41360_1313617.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/3ab3nnuhj0l01/card-image_a0358056.png",
@@ -12680,9 +12671,24 @@
       "sourcePage": "https://www.marvelrivals.com/20241124/41360_1195753.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/2ggfqgft8uagz/card-image_15b64b28.png",
+      "url": "https://www.marvelrivals.com/img/heroes/1zvubw4gcz9v9/card-image_2cf2ec66.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195676.html"
+      "sourcePage": "https://www.marvelrivals.com/20250408/41360_1225547.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1e3akq165rqt0/card-image_f6ec2273.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20251114/41360_1270998.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1e3akq165rqt0/card-image_f6ec2273.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20251114/41360_1270998.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1zvubw4gcz9v9/card-image_2cf2ec66.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250408/41360_1225547.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/2ggfqgft8uagz/card-image_15b64b28.png",
@@ -12690,14 +12696,19 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195676.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3srgsedhnqwpy/card-image_e28af8be.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2ggfqgft8uagz/card-image_15b64b28.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260911/41360_1313617.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195676.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3srgsedhnqwpy/card-image_e28af8be.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0y3irl675pm6t/card-image_608356c8.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260911/41360_1313617.html"
+      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213050.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/0y3irl675pm6t/card-image_608356c8.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213050.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/26wbd16jct7y3/card-image_6fdeb0f0.png",
@@ -12708,26 +12719,6 @@
       "url": "https://www.marvelrivals.com/img/heroes/26wbd16jct7y3/card-image_6fdeb0f0.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195678.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/3qm0npe20wgl7/card-image_d561d035.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241201/41360_1197227.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/3qm0npe20wgl7/card-image_d561d035.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241201/41360_1197227.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/2dtihs4hzomix/card-image_28913c87.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195687.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/2dtihs4hzomix/card-image_28913c87.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195687.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/0qmdlat6ntsoy/card-image_423cad6f.png",
@@ -12750,34 +12741,34 @@
       "sourcePage": "https://www.marvelrivals.com/20250108/41360_1205353.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0v334i0a6c44e/card-image_9472d62d.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3qm0npe20wgl7/card-image_d561d035.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260707/41360_1306826.html"
+      "sourcePage": "https://www.marvelrivals.com/20241201/41360_1197227.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0v334i0a6c44e/card-image_9472d62d.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3qm0npe20wgl7/card-image_d561d035.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260707/41360_1306826.html"
+      "sourcePage": "https://www.marvelrivals.com/20241201/41360_1197227.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0y3irl675pm6t/card-image_608356c8.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2dtihs4hzomix/card-image_28913c87.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213050.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195687.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0y3irl675pm6t/card-image_608356c8.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2dtihs4hzomix/card-image_28913c87.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213050.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195687.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1d6lxkihe5j49/card-image_f0c76423.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2medpbnf8yfaj/card-image_fb3de11b.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195662.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195671.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/1d6lxkihe5j49/card-image_f0c76423.png",
+      "url": "https://www.marvelrivals.com/img/heroes/2medpbnf8yfaj/card-image_fb3de11b.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195662.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195671.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/28nlw6cpjo8pz/card-image_6605830b.png",
@@ -12790,14 +12781,24 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195682.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/2medpbnf8yfaj/card-image_fb3de11b.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0v334i0a6c44e/card-image_9472d62d.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195671.html"
+      "sourcePage": "https://www.marvelrivals.com/20260707/41360_1306826.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/2medpbnf8yfaj/card-image_fb3de11b.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0v334i0a6c44e/card-image_9472d62d.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195671.html"
+      "sourcePage": "https://www.marvelrivals.com/20260707/41360_1306826.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1d6lxkihe5j49/card-image_f0c76423.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195662.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/1d6lxkihe5j49/card-image_f0c76423.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195662.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/25xs3w66dq13a/card-image_b5606f0d.png",
@@ -12818,6 +12819,36 @@
       "url": "https://www.marvelrivals.com/img/heroes/0wgpqtfwmiobl/card-image_148a420c.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195655.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/109bxrqivqg25/card-image_640636d6.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250108/41360_1205352.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/109bxrqivqg25/card-image_640636d6.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250108/41360_1205352.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/3d57v7spb7z92/card-image_683137ac.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195656.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/3d57v7spb7z92/card-image_683137ac.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195656.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/14srzf1eun6qj/card-image_54d9f853.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195686.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/14srzf1eun6qj/card-image_54d9f853.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195686.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/2mpwiwa9ct6hn/card-image_4f49e4f5.png",
@@ -12835,36 +12866,6 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195685.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/14srzf1eun6qj/card-image_54d9f853.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195686.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/14srzf1eun6qj/card-image_54d9f853.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195686.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/109bxrqivqg25/card-image_640636d6.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250108/41360_1205352.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/109bxrqivqg25/card-image_640636d6.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250108/41360_1205352.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/3jcs8kuv4wzpi/card-image_76c336f2.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250710/41360_1246363.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/3jcs8kuv4wzpi/card-image_76c336f2.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250710/41360_1246363.html"
-    },
-    {
       "url": "https://www.marvelrivals.com/img/heroes/0igyncbe3223v/card-image_f8616ce0.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20241124/41360_1195754.html"
@@ -12875,14 +12876,14 @@
       "sourcePage": "https://www.marvelrivals.com/20241124/41360_1195754.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3d57v7spb7z92/card-image_683137ac.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0arjd4dso01gy/card-image_55754f08.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195656.html"
+      "sourcePage": "https://www.marvelrivals.com/20251212/41360_1276333.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3d57v7spb7z92/card-image_683137ac.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0arjd4dso01gy/card-image_55754f08.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195656.html"
+      "sourcePage": "https://www.marvelrivals.com/20251212/41360_1276333.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/1r7dptnv9wuzj/card-image_f33ea278.png",
@@ -12895,14 +12896,14 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195663.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0arjd4dso01gy/card-image_55754f08.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3jcs8kuv4wzpi/card-image_76c336f2.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20251212/41360_1276333.html"
+      "sourcePage": "https://www.marvelrivals.com/20250710/41360_1246363.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/0arjd4dso01gy/card-image_55754f08.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3jcs8kuv4wzpi/card-image_76c336f2.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20251212/41360_1276333.html"
+      "sourcePage": "https://www.marvelrivals.com/20250710/41360_1246363.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/20s4uxvi8x721/card-image_02720cef.png",
@@ -12945,14 +12946,14 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195683.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/004fazux9pvyb/card-image_6f240dc4.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3g61jk7soo18x/card-image_4f2df36a.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195673.html"
+      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213067.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/004fazux9pvyb/card-image_6f240dc4.png",
+      "url": "https://www.marvelrivals.com/img/heroes/3g61jk7soo18x/card-image_4f2df36a.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195673.html"
+      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213067.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/0szgnvcxspazm/card-image_93cea5ec.png",
@@ -12975,34 +12976,19 @@
       "sourcePage": "https://www.marvelrivals.com/20260807/41360_1310474.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3g61jk7soo18x/card-image_4f2df36a.png",
+      "url": "https://www.marvelrivals.com/img/heroes/004fazux9pvyb/card-image_6f240dc4.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213067.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195673.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/3g61jk7soo18x/card-image_4f2df36a.png",
+      "url": "https://www.marvelrivals.com/img/heroes/004fazux9pvyb/card-image_6f240dc4.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250220/41360_1213067.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/3967ycx3ftnjf/card-image_dedc2d02.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20250529/41360_1237549.html"
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195673.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/3967ycx3ftnjf/card-image_dedc2d02.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20250529/41360_1237549.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/0jhzg2kej6tzh/card-image_fc50f81c.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260320/41360_1292187.html"
-    },
-    {
-      "url": "https://www.marvelrivals.com/img/heroes/0jhzg2kej6tzh/card-image_fc50f81c.png",
-      "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20260320/41360_1292187.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/0eez9a3uaamlz/card-image_b7e4a10f.png",
@@ -13015,14 +13001,19 @@
       "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195657.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/29jechwuy3hum/card-image_dea0a964.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0jhzg2kej6tzh/card-image_fc50f81c.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195681.html"
+      "sourcePage": "https://www.marvelrivals.com/20260320/41360_1292187.html"
     },
     {
-      "url": "https://www.marvelrivals.com/img/heroes/29jechwuy3hum/card-image_dea0a964.png",
+      "url": "https://www.marvelrivals.com/img/heroes/0jhzg2kej6tzh/card-image_fc50f81c.png",
       "error": "HTTP 404",
-      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195681.html"
+      "sourcePage": "https://www.marvelrivals.com/20260320/41360_1292187.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/3967ycx3ftnjf/card-image_dedc2d02.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20250529/41360_1237549.html"
     },
     {
       "url": "https://www.marvelrivals.com/img/heroes/0igspdjvuz3u1/card-image_83f0b04b.png",
@@ -13043,6 +13034,16 @@
       "url": "https://www.marvelrivals.com/img/heroes/09hxm7p0c7nmn/card-image_f795543f.png",
       "error": "HTTP 404",
       "sourcePage": "https://www.marvelrivals.com/20241204/41360_1198101.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/29jechwuy3hum/card-image_dea0a964.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195681.html"
+    },
+    {
+      "url": "https://www.marvelrivals.com/img/heroes/29jechwuy3hum/card-image_dea0a964.png",
+      "error": "HTTP 404",
+      "sourcePage": "https://www.marvelrivals.com/20241123/41360_1195681.html"
     }
   ],
   "teamProvenance": [

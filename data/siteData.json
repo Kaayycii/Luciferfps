@@ -69,9 +69,9 @@
     ],
     "officialCatalog": {
       "sourceUrl": "https://www.marvelrivals.com/",
-      "updatedAt": "2026-11-13T18:36:04.247Z",
+      "updatedAt": "2026-12-14T23:13:34.052Z",
       "publishedMapCount": 23,
-      "publishedHeroCount": 54
+      "publishedHeroCount": 55
     }
   },
   "heroes": [
@@ -8224,7 +8224,413 @@
         }
       ],
       "forms": null,
-      "balanceHistory": [],
+      "balanceHistory": [
+        {
+          "id": "2026-09-11",
+          "date": "2026-09-11",
+          "title": "Patch - September 11 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/20260909/41548_1313441.html",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Dual Desert Eagles & Dual Desert Eagles - Upgraded Damage Falloff: Adjust maximum Damage Falloff at 30m from 50% to 75%.",
+              "facts": [
+                "30m",
+                "50%",
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase healing gained during The Ban Hammer and The Ban Hammer - Upgraded from 25/s to 35/s. Increase Bonus Health gained when releasing The Ban Hammer (Ultimate Ability) and The Big Test (Ultimate Ability) from 200 to 300.",
+              "facts": [
+                "25",
+                "35",
+                "200",
+                "300"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Duelist single shot damage from 38 to 42.",
+              "facts": [
+                "38",
+                "42"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Reduce Deadpool In Your Area - Strategist and Deadpool In Your Area - Strategist Upgraded cooldown from 12s to 10s.",
+              "facts": [
+                "12s",
+                "10s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-07-10",
+          "date": "2026-07-10",
+          "title": "Patch - July 10 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Vanguard single-shot damage from 34 to 36 (standard) and from 39 to 40 (upgraded).",
+              "facts": [
+                "34",
+                "36",
+                "39",
+                "40"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Deadpool In Your Area - Upgraded (Vanguard): Increase the Damage Reduction provided to allies from 20% to 25% and from 30% to 35% for Deadpool.",
+              "facts": [
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 450 to 500.",
+              "facts": [
+                "450",
+                "500"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-3",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove the Team-Up Anchor 50 Bonus Health.",
+              "facts": [
+                "50"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Damage Boost.",
+              "facts": [
+                "5%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Healing Boost.",
+              "facts": [
+                "5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-06-12",
+          "date": "2026-06-12",
+          "title": "Patch - June 12 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "In gun form, increase Bouncing Bobblehead continuous healing provided by the spell field from 40/s to 50/s (standard); and from 50/s to 55/s (upgraded).",
+              "facts": [
+                "40",
+                "50",
+                "50",
+                "55"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-05-15",
+          "date": "2026-05-15",
+          "title": "Patch - May 15 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) healing provided while active from 50/s to 25/s.",
+              "facts": [
+                "50",
+                "25"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Dual Desert Eagles - Vanguard single-shot damage from 36 to 34 (standard) and from 42 to 39 (upgraded).",
+              "facts": [
+                "36",
+                "34",
+                "42",
+                "39"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-04-17",
+          "date": "2026-04-17",
+          "title": "Patch - April 17 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) Bonus Health gained per hammer hit from 80 to 60 (standard) and from 80 to 70 (upgraded).",
+              "facts": [
+                "80",
+                "60",
+                "80",
+                "70"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) damage dealt per hammer hit from 45 to 35.",
+              "facts": [
+                "45",
+                "35"
+              ]
+            },
+            {
+              "id": "deadpool-2",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce bonus Attack Speed provided by Deadpool in Your Area - Vanguard to Dual Desert Eagles - Vanguard from 60% to 40%.",
+              "facts": [
+                "60%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-26",
+          "date": "2026-03-26",
+          "title": "Patch - March 26 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Slightly reduced Deadpool's mobility. (We noticed some players using extreme inputs to execute a rapid cycle combo of Kick@$$ Katanas -> Hazardous Hijinks -> Bunny Hop.",
+              "facts": []
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Bunny Bounce (Vanguard), Bunny Hop (Duelist), and Healing Hop (Strategist) now have a 0.5s cooldown after a successful refresh. (Note: Because this cooldown is so short, it will not be displayed on the ability icon.)",
+              "facts": [
+                "0.5s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-20",
+          "date": "2026-03-20",
+          "title": "Patch - March 20 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Deadpool In Your Area - Vanguard (Upgraded) Damage Reduction from 40% to 30%.",
+              "facts": [
+                "40%",
+                "30%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "title": "Patch - February 13 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Healing Amount gained when releasing Pop Quiz! (Ultimate Ability) from 30 to 35 and from 60 to 70 upon passing the challenge.",
+              "facts": [
+                "30",
+                "35",
+                "60",
+                "70"
+              ]
+            }
+          ]
+        }
+      ],
       "sourceUrl": "https://www.marvelrivals.com/heroes/",
       "thumbnail": "https://arianwever.com/Graphics/Derived/Hero%20Icons/72/Hero_Icon_Deadpool.webp"
     },
@@ -12555,7 +12961,413 @@
         }
       ],
       "forms": null,
-      "balanceHistory": [],
+      "balanceHistory": [
+        {
+          "id": "2026-09-11",
+          "date": "2026-09-11",
+          "title": "Patch - September 11 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/20260909/41548_1313441.html",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Dual Desert Eagles & Dual Desert Eagles - Upgraded Damage Falloff: Adjust maximum Damage Falloff at 30m from 50% to 75%.",
+              "facts": [
+                "30m",
+                "50%",
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase healing gained during The Ban Hammer and The Ban Hammer - Upgraded from 25/s to 35/s. Increase Bonus Health gained when releasing The Ban Hammer (Ultimate Ability) and The Big Test (Ultimate Ability) from 200 to 300.",
+              "facts": [
+                "25",
+                "35",
+                "200",
+                "300"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Duelist single shot damage from 38 to 42.",
+              "facts": [
+                "38",
+                "42"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Reduce Deadpool In Your Area - Strategist and Deadpool In Your Area - Strategist Upgraded cooldown from 12s to 10s.",
+              "facts": [
+                "12s",
+                "10s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-07-10",
+          "date": "2026-07-10",
+          "title": "Patch - July 10 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Vanguard single-shot damage from 34 to 36 (standard) and from 39 to 40 (upgraded).",
+              "facts": [
+                "34",
+                "36",
+                "39",
+                "40"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Deadpool In Your Area - Upgraded (Vanguard): Increase the Damage Reduction provided to allies from 20% to 25% and from 30% to 35% for Deadpool.",
+              "facts": [
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 450 to 500.",
+              "facts": [
+                "450",
+                "500"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-3",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove the Team-Up Anchor 50 Bonus Health.",
+              "facts": [
+                "50"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Damage Boost.",
+              "facts": [
+                "5%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Healing Boost.",
+              "facts": [
+                "5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-06-12",
+          "date": "2026-06-12",
+          "title": "Patch - June 12 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "In gun form, increase Bouncing Bobblehead continuous healing provided by the spell field from 40/s to 50/s (standard); and from 50/s to 55/s (upgraded).",
+              "facts": [
+                "40",
+                "50",
+                "50",
+                "55"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-05-15",
+          "date": "2026-05-15",
+          "title": "Patch - May 15 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) healing provided while active from 50/s to 25/s.",
+              "facts": [
+                "50",
+                "25"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Dual Desert Eagles - Vanguard single-shot damage from 36 to 34 (standard) and from 42 to 39 (upgraded).",
+              "facts": [
+                "36",
+                "34",
+                "42",
+                "39"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-04-17",
+          "date": "2026-04-17",
+          "title": "Patch - April 17 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) Bonus Health gained per hammer hit from 80 to 60 (standard) and from 80 to 70 (upgraded).",
+              "facts": [
+                "80",
+                "60",
+                "80",
+                "70"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) damage dealt per hammer hit from 45 to 35.",
+              "facts": [
+                "45",
+                "35"
+              ]
+            },
+            {
+              "id": "deadpool-2",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce bonus Attack Speed provided by Deadpool in Your Area - Vanguard to Dual Desert Eagles - Vanguard from 60% to 40%.",
+              "facts": [
+                "60%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-26",
+          "date": "2026-03-26",
+          "title": "Patch - March 26 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Slightly reduced Deadpool's mobility. (We noticed some players using extreme inputs to execute a rapid cycle combo of Kick@$$ Katanas -> Hazardous Hijinks -> Bunny Hop.",
+              "facts": []
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Bunny Bounce (Vanguard), Bunny Hop (Duelist), and Healing Hop (Strategist) now have a 0.5s cooldown after a successful refresh. (Note: Because this cooldown is so short, it will not be displayed on the ability icon.)",
+              "facts": [
+                "0.5s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-20",
+          "date": "2026-03-20",
+          "title": "Patch - March 20 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Deadpool In Your Area - Vanguard (Upgraded) Damage Reduction from 40% to 30%.",
+              "facts": [
+                "40%",
+                "30%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "title": "Patch - February 13 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Healing Amount gained when releasing Pop Quiz! (Ultimate Ability) from 30 to 35 and from 60 to 70 upon passing the challenge.",
+              "facts": [
+                "30",
+                "35",
+                "60",
+                "70"
+              ]
+            }
+          ]
+        }
+      ],
       "sourceUrl": "https://www.marvelrivals.com/heroes/",
       "thumbnail": "https://arianwever.com/Graphics/Derived/Hero%20Icons/72/Hero_Icon_Deadpool.webp"
     },
@@ -29556,25 +30368,407 @@
       "forms": null,
       "balanceHistory": [
         {
-          "id": "2026-11-13",
-          "date": "2026-11-13",
-          "title": "Season 11 / Balance Post — November 13 2026",
-          "url": "https://www.marvelrivals.com/balancepost/20261110/41667_1319209.html",
+          "id": "2026-09-11",
+          "date": "2026-09-11",
+          "title": "Patch - September 11 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/20260909/41548_1313441.html",
           "changes": [
             {
-              "hero": "Tankpool",
-              "text": "The Big Test no longer grants nearby allies 50 Bonus Health; self Bonus Health increased from 300 to 400 and the upgraded form self conversion increased from 1 to 1.5.",
-              "type": "rework",
-              "section": "Tankpool",
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
               "scope": "hero",
+              "type": "buff",
+              "text": "Dual Desert Eagles & Dual Desert Eagles - Upgraded Damage Falloff: Adjust maximum Damage Falloff at 30m from 50% to 75%.",
+              "facts": [
+                "30m",
+                "50%",
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase healing gained during The Ban Hammer and The Ban Hammer - Upgraded from 25/s to 35/s. Increase Bonus Health gained when releasing The Ban Hammer (Ultimate Ability) and The Big Test (Ultimate Ability) from 200 to 300.",
+              "facts": [
+                "25",
+                "35",
+                "200",
+                "300"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Duelist single shot damage from 38 to 42.",
+              "facts": [
+                "38",
+                "42"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Reduce Deadpool In Your Area - Strategist and Deadpool In Your Area - Strategist Upgraded cooldown from 12s to 10s.",
+              "facts": [
+                "12s",
+                "10s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Upgrade! Reduce experience required for every \"Upgrade!\" to 75% of the original values.",
+              "facts": [
+                "75%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-07-10",
+          "date": "2026-07-10",
+          "title": "Patch - July 10 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Dual Desert Eagles - Vanguard single-shot damage from 34 to 36 (standard) and from 39 to 40 (upgraded).",
+              "facts": [
+                "34",
+                "36",
+                "39",
+                "40"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Deadpool In Your Area - Upgraded (Vanguard): Increase the Damage Reduction provided to allies from 20% to 25% and from 30% to 35% for Deadpool.",
+              "facts": [
+                "20%",
+                "25%",
+                "30%",
+                "35%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-2",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base Health from 450 to 500.",
+              "facts": [
+                "450",
+                "500"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-3",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove the Team-Up Anchor 50 Bonus Health.",
+              "facts": [
+                "50"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Damage Boost.",
+              "facts": [
+                "5%"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Remove Team-Up Anchor bonus 5% Healing Boost.",
+              "facts": [
+                "5%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-06-12",
+          "date": "2026-06-12",
+          "title": "Patch - June 12 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "In gun form, increase Bouncing Bobblehead continuous healing provided by the spell field from 40/s to 50/s (standard); and from 50/s to 55/s (upgraded).",
+              "facts": [
+                "40",
+                "50",
+                "50",
+                "55"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-05-15",
+          "date": "2026-05-15",
+          "title": "Patch - May 15 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) healing provided while active from 50/s to 25/s.",
               "facts": [
                 "50",
-                "300",
-                "400",
-                "1",
-                "1.5"
-              ],
-              "id": "Tankpool-9"
+                "25"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Dual Desert Eagles - Vanguard single-shot damage from 36 to 34 (standard) and from 42 to 39 (upgraded).",
+              "facts": [
+                "36",
+                "34",
+                "42",
+                "39"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-04-17",
+          "date": "2026-04-17",
+          "title": "Patch - April 17 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) Bonus Health gained per hammer hit from 80 to 60 (standard) and from 80 to 70 (upgraded).",
+              "facts": [
+                "80",
+                "60",
+                "80",
+                "70"
+              ]
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce The Ban Hammer (Gun Form Ultimate Ability) damage dealt per hammer hit from 45 to 35.",
+              "facts": [
+                "45",
+                "35"
+              ]
+            },
+            {
+              "id": "deadpool-2",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce bonus Attack Speed provided by Deadpool in Your Area - Vanguard to Dual Desert Eagles - Vanguard from 60% to 40%.",
+              "facts": [
+                "60%",
+                "40%"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-26",
+          "date": "2026-03-26",
+          "title": "Patch - March 26 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Slightly reduced Deadpool's mobility. (We noticed some players using extreme inputs to execute a rapid cycle combo of Kick@$$ Katanas -> Hazardous Hijinks -> Bunny Hop.",
+              "facts": []
+            },
+            {
+              "id": "deadpool-1",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Bunny Bounce (Vanguard), Bunny Hop (Duelist), and Healing Hop (Strategist) now have a 0.5s cooldown after a successful refresh. (Note: Because this cooldown is so short, it will not be displayed on the ability icon.)",
+              "facts": [
+                "0.5s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-03-20",
+          "date": "2026-03-20",
+          "title": "Patch - March 20 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-vanguard-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Reduce Deadpool In Your Area - Vanguard (Upgraded) Damage Reduction from 40% to 30%.",
+              "facts": [
+                "40%",
+                "30%"
+              ]
+            },
+            {
+              "id": "deadpool-vanguard-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Vanguard)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase base health from 250 to 275.",
+              "facts": [
+                "250",
+                "275"
+              ]
+            },
+            {
+              "id": "deadpool-duelist-1",
+              "hero": "Deadpool",
+              "section": "Deadpool (Duelist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            },
+            {
+              "id": "deadpool-strategist-0",
+              "hero": "Deadpool",
+              "section": "Deadpool (Strategist)",
+              "scope": "hero",
+              "type": "nerf",
+              "text": "Increase Ultimate Ability cooldown from 45s to 60s.",
+              "facts": [
+                "45s",
+                "60s"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2026-02-13",
+          "date": "2026-02-13",
+          "title": "Patch - February 13 2026",
+          "url": "https://www.marvelrivals.com/gameupdate/",
+          "changes": [
+            {
+              "id": "deadpool-0",
+              "hero": "Deadpool",
+              "section": "Deadpool",
+              "scope": "hero",
+              "type": "buff",
+              "text": "Increase Healing Amount gained when releasing Pop Quiz! (Ultimate Ability) from 30 to 35 and from 60 to 70 upon passing the challenge.",
+              "facts": [
+                "30",
+                "35",
+                "60",
+                "70"
+              ]
             }
           ]
         }

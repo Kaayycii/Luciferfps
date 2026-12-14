@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T17:24:39.933Z",
+  "updatedAt": "2026-12-14T23:13:32.910Z",
   "sources": [
     {
       "id": "game-home",
@@ -9,6 +9,11 @@
       "status": "ok",
       "articleCount": 13,
       "articleIds": [
+        "game-1322608",
+        "game-1322406",
+        "game-1322474",
+        "game-1322307",
+        "game-1321795",
         "game-1320745",
         "game-1319867",
         "game-1319403",
@@ -16,15 +21,10 @@
         "game-1319209",
         "game-1318632",
         "game-1318635",
-        "game-1318421",
-        "game-1317925",
-        "game-1317554",
-        "game-1317253",
-        "game-1317131",
-        "game-1316982"
+        "game-1318421"
       ],
-      "contentFingerprint": "6623761901f46fa4e57cdf9ac238dbf1ca3d21a51d1f2b5e04322b90c96aaff9",
-      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
+      "contentFingerprint": "d5887d762c565d8fbe56fd8d7700d0b01bc4176db610918fcdd60d4f46061273",
+      "lastContentChangeAt": "2026-12-14T23:13:32.910Z"
     },
     {
       "id": "game-updates",
@@ -33,18 +33,18 @@
       "status": "ok",
       "articleCount": 9,
       "articleIds": [
+        "game-1322474",
+        "game-1321795",
         "game-1320745",
         "game-1319867",
         "game-1319332",
         "game-1318632",
         "game-1317925",
         "game-1317253",
-        "game-1316588",
-        "game-1315865",
-        "game-1315568"
+        "game-1316588"
       ],
-      "contentFingerprint": "00218a98a35d8c18fe408cab0cdd25a3b076808247ee4ba0f4f386caff7cf4b2",
-      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
+      "contentFingerprint": "88ca0749218b09d71b92af25ea1df54bdac5534cf1cbfed10526d2a7267ac22c",
+      "lastContentChangeAt": "2026-12-14T23:13:32.910Z"
     },
     {
       "id": "game-balance",
@@ -53,6 +53,7 @@
       "status": "ok",
       "articleCount": 9,
       "articleIds": [
+        "game-1322307",
         "game-1319209",
         "game-1315864",
         "game-1313334",
@@ -60,11 +61,10 @@
         "game-1307328",
         "game-1306647",
         "game-1303507",
-        "game-1299947",
-        "game-1295988"
+        "game-1299947"
       ],
-      "contentFingerprint": "25a6fd468632cf4b51fdacedff17c4462c3778ce016de6ebda7a5895900bc7f2",
-      "lastContentChangeAt": "2026-11-13T18:08:12.587Z"
+      "contentFingerprint": "e1ce4bd987e76a3db5fd088d49c7b05dd89cff7a8e3df0ad300a0398f8106ddd",
+      "lastContentChangeAt": "2026-12-14T23:13:32.910Z"
     },
     {
       "id": "game-announcements",
@@ -73,6 +73,7 @@
       "status": "ok",
       "articleCount": 9,
       "articleIds": [
+        "game-1322608",
         "game-1318635",
         "game-1317131",
         "game-1316802",
@@ -80,11 +81,10 @@
         "game-1314225",
         "game-1313065",
         "game-1312335",
-        "game-1311340",
-        "game-1308181"
+        "game-1311340"
       ],
-      "contentFingerprint": "7366095cc054a9405991b3af245b21a22f7313dc057843d04d9944742588671a",
-      "lastContentChangeAt": "2026-11-09T17:23:32.354Z"
+      "contentFingerprint": "248a97d7a2082a984ca680d4d2d434f37818208389433cd376a2a656062b3823",
+      "lastContentChangeAt": "2026-12-14T23:13:32.910Z"
     },
     {
       "id": "ignite-official",
@@ -93,6 +93,7 @@
       "status": "ok",
       "articleCount": 12,
       "articleIds": [
+        "ignite-1322194",
         "ignite-1321444",
         "ignite-1320225",
         "ignite-1319108",
@@ -103,14 +104,80 @@
         "ignite-1306640",
         "ignite-1305457",
         "ignite-1300009",
-        "ignite-1295963",
-        "ignite-1293092"
+        "ignite-1295963"
       ],
-      "contentFingerprint": "73f2f61e8609e63de11fd8dcf7a1fb51e60e16ef52aa2ac7d8ef53040306a7e3",
-      "lastContentChangeAt": "2026-11-30T17:23:14.747Z"
+      "contentFingerprint": "f475d2a3413714d54f39661d6aa4e206293aeb0b49c2772b68ec67e4a3d48a55",
+      "lastContentChangeAt": "2026-12-14T23:13:32.910Z"
     }
   ],
   "articles": [
+    {
+      "id": "game-1322608",
+      "title": "20261211 MRC Supplementary Notice - Marvel Rivals Championship Season 11 Schedule Adjustments",
+      "url": "https://www.marvelrivals.com/announcements/20261210/40955_1322608.html",
+      "publishedAt": "2026-12-10",
+      "category": "announcements",
+      "sourceIds": [
+        "game-announcements",
+        "game-home"
+      ]
+    },
+    {
+      "id": "game-1322406",
+      "title": "Season 11.5: Dracula Joins the Roster // Dev Vision Vol. 24 | Marvel Rivals",
+      "url": "https://www.marvelrivals.com/devdiaries/20261209/40954_1322406.html",
+      "publishedAt": "2026-12-09",
+      "category": "development",
+      "sourceIds": [
+        "game-home"
+      ]
+    },
+    {
+      "id": "game-1322474",
+      "title": "Marvel Rivals Version 20261211 Patch Notes - Season 11.5 Begins!",
+      "url": "https://www.marvelrivals.com/gameupdate/20261209/41548_1322474.html",
+      "publishedAt": "2026-12-09",
+      "category": "patches",
+      "effectiveAt": "2026-12-11",
+      "sourceIds": [
+        "game-home",
+        "game-updates"
+      ]
+    },
+    {
+      "id": "game-1322307",
+      "title": "Marvel Rivals Version 20261211 Balance Post",
+      "url": "https://www.marvelrivals.com/balancepost/20261208/41667_1322307.html",
+      "publishedAt": "2026-12-08",
+      "category": "balance",
+      "effectiveAt": "2026-12-11",
+      "sourceIds": [
+        "game-balance",
+        "game-home"
+      ]
+    },
+    {
+      "id": "ignite-1322194",
+      "title": "Swamp Gaming Win the Marvel Rivals Ignite 2026 Grand Finals",
+      "url": "https://www.marvelrivalsesports.com/20261207/42828_1322194.html",
+      "publishedAt": "2026-12-07",
+      "category": "esports",
+      "sourceIds": [
+        "ignite-official"
+      ]
+    },
+    {
+      "id": "game-1321795",
+      "title": "Marvel Rivals Version 20261203 Patch Notes",
+      "url": "https://www.marvelrivals.com/gameupdate/20261202/41548_1321795.html",
+      "publishedAt": "2026-12-02",
+      "category": "patches",
+      "effectiveAt": "2026-12-03",
+      "sourceIds": [
+        "game-home",
+        "game-updates"
+      ]
+    },
     {
       "id": "ignite-1321444",
       "title": "Welcome to the 2027 Marvel Rivals Esports Season: Dynasty & Rebirth",
